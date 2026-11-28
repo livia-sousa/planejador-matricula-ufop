@@ -1,2 +1,12 @@
 :root{font:16px system-ui,sans-serif;color:#261b24;background:#f8f4f2;--vinho:#74203f;--linha:#eadfe3}
 *{box-sizing:border-box}body{margin:0}header{background:var(--vinho);color:white;padding:2rem max(5vw,1rem);border-bottom:5px solid #cf9ba9}header p{margin:0;letter-spacing:.04em}h1{font: bold clamp(2rem,5vw,3.8rem) Georgia;margin:.35rem 0}h2{font: bold 1.4rem Georgia;margin:0 0 1rem}main{max-width:1450px;margin:auto;padding:1.25rem}.layout{display:grid;grid-template-columns:270px minmax(0,1fr);gap:1rem}section{background:white;border:1px solid var(--linha);border-radius:16px;padding:1rem;margin-bottom:1rem}.fonte{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}.fonte p{margin:0}input,select,button{font:inherit;border:1px solid #ae9ca6;border-radius:8px;padding:.45rem;background:white;color:inherit}button{background:var(--vinho);color:white;cursor:pointer}label{display:block}details{margin-top:1rem}summary{cursor:pointer}#concluidas,#lista{max-height:28rem;overflow:auto}#concluidas label{padding:.35rem 0}.intervalo,.filtros{display:flex;gap:.5rem;flex-wrap:wrap;margin:.6rem 0}#semana{display:grid;grid-template-columns:repeat(7,minmax(115px,1fr));gap:.45rem;overflow:auto}.dia{min-height:170px;background:#faf7f8;border:1px solid var(--linha);border-radius:10px;padding:.45rem}.dia h3{margin:.2rem 0 .6rem}.aula,.ocupado{display:block;padding:.4rem;margin:.25rem 0;border-radius:6px;background:#eee2fa;font-size:.85rem}.ocupado{background:#ece8e3}.disc{padding:.7rem 0;border-bottom:1px solid var(--linha)}.disc small{display:block;margin:.25rem 0}.disc button,#bloqueios button{margin:.2rem .3rem .2rem 0}#horas{width:100%}a{color:var(--vinho)}@media(max-width:800px){.layout{display:block}}
+
+.disc h3{font-size:1rem;margin:0 0 .2rem}
+.turma{margin:.55rem 0;padding:.6rem .75rem;border:1px solid var(--linha);border-radius:10px;border-left:4px solid #a594a1}
+.turma[data-status="compativel"]{border-left-color:#38795e;background:#f6fcf8}
+.turma[data-status="conflito"],.turma[data-status="prerequisito"]{border-left-color:#a35c13;background:#fffcf6}
+.turma p{margin:.25rem 0;font-size:.9rem}
+.turma .motivo{font-weight:650}
+.turma a{font-size:.84rem}
+.turma button{display:block;margin-top:.45rem}
+#erro{color:#842b27}

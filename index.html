@@ -6,12 +6,13 @@
 <link rel="stylesheet" href="estilo.css">
 <header><p>Ciência da Computação · UFOP</p><h1>Planejador de matrícula</h1><span>Currículo 5</span></header>
 <main>
-  <section class="fonte"><label>Base de horários <select id="modo"><option value="demo">Demonstração simulada</option><option value="oficial">Oferta oficial</option></select></label><p id="fonte"></p></section>
+  <p id="erro" role="alert" hidden></p>
+  <section class="fonte"><p id="fonte">Carregando oferta…</p><label>Cenário do TCC <select id="cenario"><option value="">Configuração manual</option></select></label></section>
   <div class="layout">
     <aside>
-      <section><h2>Meu percurso</h2><label>Horas integralizadas <input id="horas" type="number" min="0" value="720"></label>
-      <details><summary>Marcar disciplinas concluídas</summary><div id="concluidas"></div></details></section>
-      <section><h2>Disponibilidade</h2><form id="bloquear"><label>Dia <select id="dia"><option value="todos">Segunda a sexta</option></select></label><div class="intervalo"><label>De <input id="inicio" type="time" required value="13:00"></label><label>Até <input id="fim" type="time" required value="18:00"></label></div><button>Bloquear horário</button><p id="mensagem" role="status"></p></form><div id="bloqueios"></div></section>
+      <section><h2>Meu percurso</h2><label>Horas integralizadas <input id="horas" type="number" min="0" value="0"></label>
+      <details open><summary>Marcar disciplinas concluídas</summary><div id="concluidas"></div></details></section>
+      <section><h2>Horários de estágio</h2><form id="bloquear"><label>Dia <select id="dia"><option value="todos">Segunda a sexta</option></select></label><div class="intervalo"><label>De <input id="inicio" type="time" required value="13:00"></label><label>Até <input id="fim" type="time" required value="18:00"></label></div><button>Bloquear horário</button><p id="mensagem" role="status"></p></form><div id="bloqueios"></div></section>
     </aside>
     <div>
       <section><h2>Minha semana</h2><p id="resumo"></p><div id="semana"></div></section>

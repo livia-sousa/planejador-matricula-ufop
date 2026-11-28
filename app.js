@@ -1,92 +1,136 @@
-import curriculo from './curriculo.js';
-import { oficial, demonstracao } from './oferta.js';
-import { avaliar } from './regras.mjs';
+import { carregarBase } from './base.mjs';
+import { avaliar, dias, faixa } from './regras.mjs';
 
 const $ = id => document.getElementById(id);
-const dias = ['Seg','Ter','Qua','Qui','Sex','Sáb','Dom'];
-const porCodigo = new Map(curriculo.map(d => [d.code, d]));
-const concluidas = new Set(['BCC201','MTM131']);
-const bloqueios = [];
-let escolhidas = [];
-const elemento = (tag, texto, classe) => {
+const criar = (tag, texto = '', classe = '') => {
   const e = document.createElement(tag);
   e.textContent = texto;
-  if (classe) e.className = classe;
+  e.className = classe;
   return e;
 };
 function botao(texto, acao) {
-  const e = elemento('button', texto);
+  const e = criar('button', texto);
   e.type = 'button';
   e.onclick = acao;
   return e;
 }
-dias.forEach((d, i) => $('dia').add(new Option(d, i)));
-for (const d of curriculo) {
-  const rotulo = elemento('label', '');
-  const caixa = document.createElement('input');
-  caixa.type = 'checkbox';
-  caixa.checked = concluidas.has(d.code);
-  caixa.onchange = () => {
-    if (caixa.checked) concluidas.add(d.code);
-    else concluidas.delete(d.code);
+
+function iniciar({ curriculo, oferta, cenarios }) {
+  const disciplinas = curriculo.disciplinas;
+  const porCodigo = new Map(disciplinas.map(d => [d.codigo, d]));
+  const turmasPorCodigo = new Map(disciplinas.map(d => [d.codigo, []]));
+  oferta.turmas.forEach(t => turmasPorCodigo.get(t.codigo).push(t));
+  const concluidas = new Set();
+  let bloqueios = [];
+  let escolhidas = [];
+  const caixas = new Map();
+  const diaUtil = Object.keys(dias).slice(0, 5);
+  $('fonte').textContent = `Oferta ${oferta.semestre} · versão ${oferta.versao} · recorte do currículo ${curriculo.curriculo}`;
+  Object.entries(dias).forEach(([id, nome]) => $('dia').add(new Option(nome, id)));
+  cenarios.forEach((c, i) => $('cenario').add(new Option(c.caso, i)));
+  for (const d of disciplinas) {
+    const rotulo = criar('label');
+    const caixa = document.createElement('input');
+    caixa.type = 'checkbox';
+    caixa.onchange = () => {
+      if (caixa.checked) concluidas.add(d.codigo);
+      else concluidas.delete(d.codigo);
+      atualizar();
+    };
+    caixas.set(d.codigo, caixa);
+    rotulo.append(caixa, ` ${d.codigo} · ${d.nome}`);
+    $('concluidas').append(rotulo);
+  }
+
+  function atualizar() {
+    const perfil = { concluidas, horas: Number($('horas').value), bloqueios, escolhidas };
+    const mantidas = escolhidas.filter(t => avaliar(porCodigo.get(t.codigo), t, perfil).status === 'compativel');
+    if (mantidas.length < escolhidas.length) $('mensagem').textContent = 'A grade foi ajustada. Veja os motivos nas turmas removidas.';
+    escolhidas = mantidas;
+    perfil.escolhidas = escolhidas;
+    $('resumo').textContent = escolhidas.length ? `${escolhidas.length} turma(s) na grade` : 'Adicione uma turma compatível para montar sua semana.';
+    const aulas = escolhidas.flatMap(t => t.encontros.map(e => ({ ...e, nome: `${t.codigo} · turma ${t.turma}` })));
+    $('semana').replaceChildren(...Object.entries(dias).map(([dia, nome]) => {
+      const coluna = criar('div', '', 'dia');
+      coluna.append(criar('h3', nome.replace('-feira', '')));
+      const eventos = [...aulas, ...bloqueios].filter(e => e.dia === dia).sort((a,b) => a.inicio.localeCompare(b.inicio));
+      for (const e of eventos) coluna.append(criar('span', `${e.inicio}–${e.fim} · ${e.nome ?? 'Estágio'}`, e.nome ? 'aula' : 'ocupado'));
+      return coluna;
+    }));
+    $('bloqueios').replaceChildren(...bloqueios.map(b => botao('Remover ' + faixa(b), () => {
+      bloqueios = bloqueios.filter(item => item !== b);
+      atualizar();
+    })));
+    const normalizar = s => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+    const busca = normalizar($('busca').value.trim());
+    const filtro = $('filtro').value;
+    const visiveis = disciplinas.filter(d => (!filtro || d.tipo === filtro) && normalizar(d.codigo + ' ' + d.nome).includes(busca));
+    const linhas = visiveis.map(d => {
+      const linha = criar('article', '', 'disc');
+      linha.dataset.codigo = d.codigo;
+      linha.append(criar('h3', `${d.codigo} · ${d.nome}`), criar('small', d.tipo));
+      const turmas = turmasPorCodigo.get(d.codigo);
+      if (!turmas.length) linha.append(criar('p', 'Turmas sem horário nesta base.'));
+      for (const t of turmas) {
+        const card = criar('div', '', 'turma');
+        card.dataset.turma = t.turma;
+        const resultado = avaliar(d, t, perfil);
+        card.dataset.status = resultado.status;
+        card.append(criar('strong', 'Turma ' + t.turma));
+        if (t.encontros.length) card.append(criar('p', t.encontros.map(faixa).join(' · ')));
+        for (const motivo of resultado.motivos) card.append(criar('p', motivo, 'motivo'));
+        const link = criar('a', t.situacao === 'confirmada_zeppelin' ? 'Fonte: Zeppelin' : 'Fonte do registro');
+        link.href = t.fonte;
+        card.append(link);
+        if (t.situacao === 'confirmada_decom_cruzamento_zeppelin_pendente') card.append(criar('small', 'Confirmada pelo DECOM · conferência no Zeppelin pendente'));
+        if (resultado.status === 'compativel') {
+          const selecionada = escolhidas.includes(t);
+          card.append(botao(selecionada ? 'Remover da grade' : 'Adicionar à grade', () => {
+            escolhidas = escolhidas.filter(item => item.codigo !== t.codigo);
+            if (!selecionada) escolhidas.push(t);
+            atualizar();
+          }));
+        }
+        linha.append(card);
+      }
+      return linha;
+    });
+    $('lista').replaceChildren(...(linhas.length ? linhas : [criar('p', 'Nenhuma disciplina encontrada.')]));
+  }
+
+  $('cenario').onchange = () => {
+    const caso = cenarios[$('cenario').value];
+    concluidas.clear();
+    (caso?.concluidas ?? []).forEach(c => concluidas.add(c));
+    caixas.forEach((caixa, codigo) => { caixa.checked = concluidas.has(codigo); });
+    $('horas').value = caso?.horas_integralizadas ?? 0;
+    $('filtro').value = caso?.caso === 'Eletiva' ? 'Eletiva' : '';
+    $('busca').value = '';
+    $('mensagem').textContent = '';
+    bloqueios = (caso?.bloqueios ?? []).map(b => ({ ...b }));
+    escolhidas = (caso?.grade ?? []).map(g => turmasPorCodigo.get(g.codigo)?.find(t => t.turma === g.turma)).filter(Boolean);
     atualizar();
   };
-  rotulo.append(caixa, ' ' + d.code + ' · ' + d.name);
-  $('concluidas').append(rotulo);
-}
-function atualizar() {
-  const demo = $('modo').value === 'demo';
-  const turmas = demo ? demonstracao : oficial.turmas;
-  const horas = Number($('horas').value);
-  const avaliarDisciplina = d => avaliar(d, concluidas, horas, turmas.filter(t => t.codigo === d.code), bloqueios, escolhidas);
-  escolhidas = escolhidas.filter(t => avaliarDisciplina(porCodigo.get(t.codigo)).opcoes.includes(t));
-  const fonte = demo ? 'Dados simulados para demonstrar a interface e as regras.' : 'Zeppelin · ' + oficial.semestre + ' · consulta em ' + oficial.consulta + '. Cobertura parcial. Confira a disponibilidade com a UFOP.';
-  $('fonte').textContent = fonte;
-  $('resumo').textContent = escolhidas.length + ' turma(s) na grade';
-  $('semana').replaceChildren(...dias.map((nome, dia) => {
-    const coluna = elemento('div', '', 'dia');
-    coluna.append(elemento('h3', nome));
-    const aulas = escolhidas.flatMap(t => t.encontros.map(e => ({...e, nome: t.codigo + ' · ' + t.id})));
-    const eventos = [...aulas, ...bloqueios].filter(e => e.dia === dia).sort((a,b) => a.inicio.localeCompare(b.inicio));
-    for (const e of eventos) coluna.append(elemento('span', e.inicio + '–' + e.fim + ' · ' + (e.nome ?? 'Indisponível'), e.nome ? 'aula' : 'ocupado'));
-    return coluna;
-  }));
-  $('bloqueios').replaceChildren(...bloqueios.map(b => botao('Remover ' + dias[b.dia] + ' ' + b.inicio, () => {
-    bloqueios.splice(bloqueios.indexOf(b),1);
-    atualizar();
-  })));
-  const normalizar = s => s.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase();
-  const filtro = $('filtro').value;
-  const busca = normalizar($('busca').value.trim());
-  const disciplinas = curriculo.filter(d => (!filtro || d.kind === filtro) && normalizar(d.code + ' ' + d.name).includes(busca));
-  disciplinas.sort((a,b) => Number(turmas.some(t => t.codigo === b.code)) - Number(turmas.some(t => t.codigo === a.code)));
-  $('lista').replaceChildren(...disciplinas.map(d => {
-    const linha = elemento('article', '', 'disc');
-    const { motivo, opcoes } = avaliarDisciplina(d);
-    linha.append(elemento('strong', d.code + ' · ' + d.name), elemento('small', d.kind + ' · ' + motivo));
-    for (const t of opcoes) {
-      const selecionada = escolhidas.includes(t);
-      linha.append(botao((selecionada ? 'Remover ' : 'Adicionar ') + t.id, () => {
-        escolhidas = escolhidas.filter(item => item.codigo !== t.codigo);
-        if (!selecionada) escolhidas.push(t);
-        atualizar();
-      }));
+  for (const id of ['horas','busca','filtro']) $(id).oninput = atualizar;
+  $('bloquear').onsubmit = evento => {
+    evento.preventDefault();
+    const inicio = $('inicio').value, fim = $('fim').value;
+    if (!inicio || !fim || inicio >= fim) {
+      $('mensagem').textContent = 'O fim precisa ser posterior ao início.';
+      return;
     }
-    return linha;
-  }));
-}
-$('modo').onchange = () => { escolhidas = []; atualizar(); };
-for (const id of ['horas','busca','filtro']) $(id).oninput = atualizar;
-$('bloquear').onsubmit = evento => {
-  evento.preventDefault();
-  const inicio = $('inicio').value, fim = $('fim').value;
-  if (inicio >= fim) {
-    $('mensagem').textContent = 'O fim precisa ser posterior ao início.';
-    return;
-  }
-  const indices = $('dia').value === 'todos' ? [0,1,2,3,4] : [Number($('dia').value)];
-  for (const dia of indices) if (!bloqueios.some(b => b.dia === dia && b.inicio === inicio && b.fim === fim)) bloqueios.push({dia,inicio,fim});
-  $('mensagem').textContent = 'Horário bloqueado.';
+    const selecionado = $('dia').value;
+    for (const dia of selecionado === 'todos' ? diaUtil : [selecionado]) {
+      if (!bloqueios.some(b => b.dia === dia && b.inicio === inicio && b.fim === fim)) bloqueios.push({ dia, inicio, fim });
+    }
+    $('mensagem').textContent = 'Horário de estágio registrado.';
+    atualizar();
+  };
   atualizar();
-};
-atualizar();
+}
+
+carregarBase().then(iniciar).catch(erro => {
+  $('fonte').textContent = 'Oferta indisponível';
+  $('erro').hidden = false;
+  $('erro').textContent = erro.message;
+});
