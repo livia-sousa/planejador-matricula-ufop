@@ -1,0 +1,279 @@
+{
+  "semestre": "2026/2",
+  "cobertura": "turmas identificadas no recorte",
+  "turmas": [
+    {
+      "codigo": "MTM112",
+      "turma": "1",
+      "departamento": "DEMAT",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/#",
+      "consulta": "2026-11-27",
+      "situacao": "confirmada_zeppelin",
+      "horario_original": "SEG 15:20-17:00(T) / QUA 15:20-17:00(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        }
+      ]
+    },
+    {
+      "codigo": "MTM112",
+      "turma": "2",
+      "departamento": "DEMAT",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/#",
+      "consulta": "2026-11-27",
+      "situacao": "confirmada_zeppelin",
+      "horario_original": "TER 10:10-12:00(T) / QUI 10:10-12:00(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ]
+    },
+    {
+      "codigo": "MTM112",
+      "turma": "3",
+      "departamento": "DEMAT",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/#",
+      "consulta": "2026-11-27",
+      "situacao": "confirmada_zeppelin",
+      "horario_original": "TER 13:30-15:10(T) / QUI 13:30-15:10(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        }
+      ]
+    },
+    {
+      "codigo": "MTM112",
+      "turma": "4",
+      "departamento": "DEMAT",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/#",
+      "consulta": "2026-11-27",
+      "situacao": "confirmada_zeppelin",
+      "horario_original": "TER 21:00-22:40(T) / QUI 19:00-20:40(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "19:00",
+          "fim": "20:40",
+          "tipo": "T"
+        }
+      ]
+    },
+    {
+      "codigo": "BCC137",
+      "turma": "1",
+      "departamento": "DECOM",
+      "fonte": "https://decom.ufop.br/decom/decom.wsgi/ensino/disciplina/bcc137/2026-2",
+      "consulta": "2026-11-27",
+      "situacao": "confirmada_decom_cruzamento_zeppelin_pendente",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "11:50"
+        },
+        {
+          "dia": "ter",
+          "inicio": "15:20",
+          "fim": "17:00"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "11:50"
+        }
+      ]
+    },
+    {
+      "codigo": "BCC137",
+      "turma": "2",
+      "departamento": "DECOM",
+      "fonte": "https://decom.ufop.br/decom/decom.wsgi/ensino/disciplina/bcc137/2026-2",
+      "consulta": "2026-11-27",
+      "situacao": "confirmada_decom_cruzamento_zeppelin_pendente",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "11:50"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "11:50"
+        },
+        {
+          "dia": "qui",
+          "inicio": "15:20",
+          "fim": "17:00"
+        }
+      ]
+    },
+    {
+      "codigo": "BCC137",
+      "turma": "3",
+      "departamento": "DECOM",
+      "fonte": "https://decom.ufop.br/decom/decom.wsgi/ensino/disciplina/bcc137/2026-2",
+      "consulta": "2026-11-27",
+      "situacao": "confirmada_decom_cruzamento_zeppelin_pendente",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "11:50"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "11:50"
+        },
+        {
+          "dia": "qui",
+          "inicio": "15:20",
+          "fim": "17:00"
+        }
+      ]
+    },
+    {
+      "codigo": "BCC137",
+      "turma": "4",
+      "departamento": "DECOM",
+      "fonte": "https://decom.ufop.br/decom/decom.wsgi/ensino/disciplina/bcc137/2026-2",
+      "consulta": "2026-11-27",
+      "situacao": "confirmada_decom_cruzamento_zeppelin_pendente",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "11:50"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "11:50"
+        },
+        {
+          "dia": "qui",
+          "inicio": "17:10",
+          "fim": "18:50"
+        }
+      ]
+    },
+    {
+      "codigo": "BCC138",
+      "turma": "11",
+      "departamento": "DECOM",
+      "fonte": "https://decom.ufop.br/decom/decom.wsgi/ensino/disciplina/bcc138/2026-2",
+      "consulta": "2026-11-27",
+      "situacao": "confirmada_decom_cruzamento_zeppelin_pendente",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "15:20",
+          "fim": "17:00"
+        },
+        {
+          "dia": "qui",
+          "inicio": "15:20",
+          "fim": "17:00"
+        }
+      ]
+    },
+    {
+      "codigo": "BCC203",
+      "turma": "11",
+      "departamento": "DECOM",
+      "fonte": "https://decom.ufop.br/decom/decom.wsgi/ensino/disciplina/bcc203/2026-2",
+      "consulta": "2026-11-27",
+      "situacao": "confirmada_decom_cruzamento_zeppelin_pendente",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "11:50"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "11:50"
+        }
+      ]
+    },
+    {
+      "codigo": "BCC463",
+      "turma": "11",
+      "departamento": "DECOM",
+      "fonte": "https://decom.ufop.br/decom/decom.wsgi/ensino/disciplina/bcc463/2026-2",
+      "consulta": "2026-11-27",
+      "situacao": "confirmada_decom_cruzamento_zeppelin_pendente",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "15:20",
+          "fim": "17:00"
+        },
+        {
+          "dia": "qua",
+          "inicio": "15:20",
+          "fim": "17:00"
+        }
+      ]
+    },
+    {
+      "codigo": "BCC466",
+      "turma": "11",
+      "departamento": "DECOM",
+      "fonte": "https://decom.ufop.br/decom/decom.wsgi/ensino/disciplina/bcc466/2026-2",
+      "consulta": "2026-11-27",
+      "situacao": "confirmada_decom_cruzamento_zeppelin_pendente",
+      "encontros": [
+        {
+          "dia": "qua",
+          "inicio": "10:10",
+          "fim": "11:50"
+        },
+        {
+          "dia": "sex",
+          "inicio": "10:10",
+          "fim": "11:50"
+        }
+      ]
+    }
+  ],
+  "versao": "2026-2-2026-11-27"
+}

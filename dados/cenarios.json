@@ -1,0 +1,133 @@
+[
+  {
+    "caso": "Reprovação",
+    "concluidas": [
+      "BCC201"
+    ],
+    "horas_integralizadas": 90,
+    "bloqueios": [],
+    "grade": [],
+    "esperado": [
+      {
+        "codigo": "BCC137",
+        "turma": "1",
+        "resultado_esperado": "compatível",
+        "regra": "BCC201 concluída e agenda livre.",
+        "resultado_observado": null
+      },
+      {
+        "codigo": "BCC137",
+        "turma": "2",
+        "resultado_esperado": "compatível",
+        "regra": "BCC201 concluída e agenda livre.",
+        "resultado_observado": null
+      },
+      {
+        "codigo": "BCC137",
+        "turma": "3",
+        "resultado_esperado": "compatível",
+        "regra": "BCC201 concluída e agenda livre.",
+        "resultado_observado": null
+      },
+      {
+        "codigo": "BCC137",
+        "turma": "4",
+        "resultado_esperado": "compatível",
+        "regra": "BCC201 concluída e agenda livre.",
+        "resultado_observado": null
+      },
+      {
+        "codigo": "BCC138",
+        "turma": "11",
+        "resultado_esperado": "bloqueada por pré-requisito",
+        "regra": "BCC137 ainda não foi concluída.",
+        "resultado_observado": null
+      },
+      {
+        "codigo": "BCC203",
+        "turma": "11",
+        "resultado_esperado": "bloqueada por pré-requisito",
+        "regra": "BCC137 ainda não foi concluída.",
+        "resultado_observado": null
+      }
+    ]
+  },
+  {
+    "caso": "Estágio",
+    "concluidas": [
+      "MTM131"
+    ],
+    "horas_integralizadas": 60,
+    "bloqueios": [
+      {
+        "dia": "seg",
+        "inicio": "15:30",
+        "fim": "16:30"
+      }
+    ],
+    "grade": [],
+    "esperado": [
+      {
+        "codigo": "MTM112",
+        "turma": "1",
+        "resultado_esperado": "conflito",
+        "regra": "Somente o encontro de segunda se sobrepõe ao estágio. O de quarta segue livre.",
+        "resultado_observado": null
+      },
+      {
+        "codigo": "MTM112",
+        "turma": "2",
+        "resultado_esperado": "compatível",
+        "regra": "MTM131 concluída e nenhum encontro coincide com o estágio.",
+        "resultado_observado": null
+      },
+      {
+        "codigo": "MTM112",
+        "turma": "3",
+        "resultado_esperado": "compatível",
+        "regra": "MTM131 concluída e nenhum encontro coincide com o estágio.",
+        "resultado_observado": null
+      },
+      {
+        "codigo": "MTM112",
+        "turma": "4",
+        "resultado_esperado": "compatível",
+        "regra": "MTM131 concluída e nenhum encontro coincide com o estágio.",
+        "resultado_observado": null
+      }
+    ]
+  },
+  {
+    "caso": "Eletiva",
+    "concluidas": [
+      "BCC201",
+      "BCC137",
+      "MTM131"
+    ],
+    "horas_integralizadas": 720,
+    "observacao": "Carga integralizada assumida para o perfil fictício. A lista identifica as disciplinas relevantes do recorte.",
+    "bloqueios": [],
+    "grade": [
+      {
+        "codigo": "MTM112",
+        "turma": "1"
+      }
+    ],
+    "esperado": [
+      {
+        "codigo": "BCC463",
+        "turma": "11",
+        "resultado_esperado": "conflito",
+        "regra": "BCC137 e 720 horas atendidos. Os dois encontros coincidem com MTM112 turma 1.",
+        "resultado_observado": null
+      },
+      {
+        "codigo": "BCC466",
+        "turma": "11",
+        "resultado_esperado": "compatível",
+        "regra": "BCC137 e 720 horas atendidos. Nenhum encontro coincide com MTM112 turma 1.",
+        "resultado_observado": null
+      }
+    ]
+  }
+]

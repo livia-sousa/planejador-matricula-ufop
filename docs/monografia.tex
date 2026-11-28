@@ -1,0 +1,35 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=3cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\title{Planejador web de matrícula para Ciência da Computação na UFOP}
+\author{Lívia Stéffanny de Sousa}
+\date{Ouro Preto, 2026}
+\begin{document}
+\maketitle
+\begin{center}Universidade Federal de Ouro Preto\\Trabalho de Conclusão de Curso II\\Versão de trabalho\end{center}
+\begin{abstract}
+Este trabalho apresenta um protótipo de planejamento de matrícula para o currículo 5 de Ciência da Computação da Universidade Federal de Ouro Preto. A aplicação cruza requisitos curriculares com os encontros semanais da oferta de turmas e verifica a compatibilidade com horários indisponíveis e turmas já selecionadas. A lógica foi testada com três cenários simulados e uma verificação complementar com turmas oficiais do Departamento de Matemática. A cobertura parcial da oferta limita a interpretação dos resultados.
+\end{abstract}
+\section{Introdução}
+A matriz curricular fornece uma sequência sugerida de disciplinas. Quando o estudante deixa uma disciplina pendente, precisa conciliar as dependências do currículo com a oferta do semestre. Horários de estágio e a necessidade de escolher eletivas acrescentam restrições a essa decisão. Na matriz analisada, Estrutura de Dados I (BCC137) é pré-requisito de Estrutura de Dados II (BCC203) e Programação Orientada a Objetos (BCC138).
+\paragraph{Pergunta de pesquisa.} Como combinar requisitos curriculares e horários ofertados para identificar turmas compatíveis com a trajetória e a disponibilidade de um estudante?
+\paragraph{Objetivo.} Implementar e verificar um planejador web que apresente opções de turmas e explique impedimentos relacionados a pré-requisitos, disponibilidade e sobreposição de aulas.
+\section{Metodologia}
+O estudo utiliza a matriz oficial de Ciência da Computação, currículo 5, identificada como 2026/1, e a oferta 2026/2 do Zeppelin, consultada em 27 de novembro de 2026 no horário de Brasília. O código da disciplina identifica o vínculo com a matriz. A turma preserva o identificador publicado, o horário original e a lista de encontros, incluindo dia, início, fim e natureza teórica ou prática.
+O protótipo filtra as turmas pelo histórico informado e pela carga horária integralizada. Em seguida, verifica cada encontro contra os períodos indisponíveis e as outras turmas escolhidas. Em um mesmo dia, duas atividades conflitam quando o início de cada uma é anterior ao fim da outra. Horários contíguos podem ser combinados.
+\section{Resultados preliminares}
+A extração inicial reuniu 41 disciplinas obrigatórias e 53 eletivas na matriz e 23 turmas oficiais do DEMAT. A página geral do DECOM foi consultada como referência de conferência. A resposta detalhada da oferta do DECOM no Zeppelin ficou pendente após erro de serviço.
+\paragraph{Reprovação simulada.} Esperava-se que a pendência em BCC137 bloqueasse BCC138 e BCC203. O teste automatizado observou os dois bloqueios e três encontros na turma simulada elegível de BCC137.
+\paragraph{Estágio simulado.} Esperava-se que a indisponibilidade de segunda a sexta, das 13h às 18h, excluísse a turma simulada de MTM112. O teste observou a exclusão. Na oferta oficial parcial, esperava-se que as turmas 2 e 4 de MTM112 continuassem compatíveis. O teste retornou esses dois identificadores.
+\paragraph{Eletiva simulada.} Esperava-se que apenas a turma simulada A de BCC127 permanecesse compatível com BCC137, pois a turma B apresenta sobreposição em um encontro. O teste retornou apenas a turma A e sinalizou a dependência de BCC139 para BCC121.
+\section{Discussão e conclusão}
+Os testes da lógica indicam que o protótipo diferencia impedimentos curriculares e conflitos de horário. A principal limitação é a ausência de horários confirmados do DECOM na extração inicial. Portanto, os cenários simulados verificam as regras da implementação. A verificação da oferta conjunta e a inspeção da interface no navegador permanecem pendentes. Como hipótese para avaliação futura, as explicações exibidas poderiam facilitar a identificação de alternativas de matrícula em relação à consulta separada das fontes.
+\section*{Fontes dos dados}
+UFOP. Pró-Reitoria de Graduação. Matriz curricular de Ciência da Computação, currículo 5, 2026/1. PDF oficial fornecido para o projeto.
+
+UFOP. Consulta de horário de aulas por departamento. Oferta 2026/2. Acesso em 27 nov. 2026. \url{https://zeppelin10.ufop.br/HorarioAulas/}.
+
+UFOP. Departamento de Computação. Horários de aula. Acesso em 27 nov. 2026. \url{https://www3.decom.ufop.br/decom/ensino/horarios_alunos/}.
+\end{document}

@@ -1,0 +1,132 @@
+{
+  "curriculo": 5,
+  "edicao_matriz": "2026/1",
+  "disciplinas": [
+    {
+      "codigo": "BCC201",
+      "nome": "Introdução à Programação",
+      "tipo": "Obrigatória",
+      "periodo": 1,
+      "pagina": 1,
+      "prerequisito_na_fonte": null,
+      "regra": {
+        "todos": []
+      }
+    },
+    {
+      "codigo": "MTM131",
+      "nome": "Geometria Analítica e Cálculo Vetorial",
+      "tipo": "Obrigatória",
+      "periodo": 1,
+      "pagina": 1,
+      "prerequisito_na_fonte": null,
+      "regra": {
+        "todos": []
+      }
+    },
+    {
+      "codigo": "BCC137",
+      "nome": "Estrutura de Dados I",
+      "tipo": "Obrigatória",
+      "periodo": 2,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC201",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC201"
+          }
+        ]
+      }
+    },
+    {
+      "codigo": "BCC138",
+      "nome": "Programação Orientada a Objetos",
+      "tipo": "Obrigatória",
+      "periodo": 3,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC137",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC137"
+          }
+        ]
+      }
+    },
+    {
+      "codigo": "BCC203",
+      "nome": "Estrutura de Dados II",
+      "tipo": "Obrigatória",
+      "periodo": 3,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC137",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC137"
+          }
+        ]
+      }
+    },
+    {
+      "codigo": "MTM112",
+      "nome": "Introdução à Álgebra Linear",
+      "tipo": "Obrigatória",
+      "periodo": 3,
+      "pagina": 1,
+      "prerequisito_na_fonte": "MTM131",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "MTM131"
+          }
+        ]
+      }
+    },
+    {
+      "codigo": "BCC463",
+      "nome": "Otimização em Redes",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas\nBCC137",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC137"
+          }
+        ]
+      }
+    },
+    {
+      "codigo": "BCC466",
+      "nome": "Técnicas Metaheurísticas para Otimização Combinatória",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas\nBCC137",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC137"
+          }
+        ]
+      }
+    }
+  ]
+}

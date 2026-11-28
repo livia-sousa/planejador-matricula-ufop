@@ -1,0 +1,13 @@
+﻿Caso;Concluídas relevantes;Horas integralizadas;Bloqueios;Grade inicial;Código;Turma;Esperado;Regra;Observado
+Reprovação;BCC201;90;;;BCC137;1;compatível;BCC201 concluída e agenda livre.;Pendente
+Reprovação;BCC201;90;;;BCC137;2;compatível;BCC201 concluída e agenda livre.;Pendente
+Reprovação;BCC201;90;;;BCC137;3;compatível;BCC201 concluída e agenda livre.;Pendente
+Reprovação;BCC201;90;;;BCC137;4;compatível;BCC201 concluída e agenda livre.;Pendente
+Reprovação;BCC201;90;;;BCC138;11;bloqueada por pré-requisito;BCC137 ainda não foi concluída.;Pendente
+Reprovação;BCC201;90;;;BCC203;11;bloqueada por pré-requisito;BCC137 ainda não foi concluída.;Pendente
+Estágio;MTM131;60;seg 15:30–16:30;;MTM112;1;conflito;Somente o encontro de segunda se sobrepõe ao estágio. O de quarta segue livre.;Pendente
+Estágio;MTM131;60;seg 15:30–16:30;;MTM112;2;compatível;MTM131 concluída e nenhum encontro coincide com o estágio.;Pendente
+Estágio;MTM131;60;seg 15:30–16:30;;MTM112;3;compatível;MTM131 concluída e nenhum encontro coincide com o estágio.;Pendente
+Estágio;MTM131;60;seg 15:30–16:30;;MTM112;4;compatível;MTM131 concluída e nenhum encontro coincide com o estágio.;Pendente
+Eletiva;BCC201, BCC137, MTM131;720;;MTM112 turma 1;BCC463;11;conflito;BCC137 e 720 horas atendidos. Os dois encontros coincidem com MTM112 turma 1.;Pendente
+Eletiva;BCC201, BCC137, MTM131;720;;MTM112 turma 1;BCC466;11;compatível;BCC137 e 720 horas atendidos. Nenhum encontro coincide com MTM112 turma 1.;Pendente
