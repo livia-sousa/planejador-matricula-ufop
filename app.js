@@ -50,11 +50,30 @@ function iniciar({ curriculo, oferta, cenarios }) {
     perfil.escolhidas = escolhidas;
     $('resumo').textContent = escolhidas.length ? `${escolhidas.length} turma(s) na grade` : 'Adicione uma turma compatível para montar sua semana.';
     const aulas = escolhidas.flatMap(t => t.encontros.map(e => ({ ...e, nome: `${t.codigo} · turma ${t.turma}` })));
-    $('semana').replaceChildren(...Object.entries(dias).map(([dia, nome]) => {
-      const coluna = criar('div', '', 'dia');
-      coluna.append(criar('h3', nome.replace('-feira', '')));
-      const eventos = [...aulas, ...bloqueios].filter(e => e.dia === dia).sort((a,b) => a.inicio.localeCompare(b.inicio));
-      for (const e of eventos) coluna.append(criar('span', `${e.inicio}–${e.fim} · ${e.nome ?? 'Estágio'}`, e.nome ? 'aula' : 'ocupado'));
+    const minuto = hora => Number(hora.slice(0,2))*60 + Number(hora.slice(3));
+    const eventosSemana = [...aulas,...bloqueios];
+    const primeiro = Math.min(8, ...eventosSemana.map(e=>Math.floor(minuto(e.inicio)/60)));
+    const ultimo = Math.max(18, ...eventosSemana.map(e=>Math.ceil(minuto(e.fim)/60)));
+    const alturas = ultimo-primeiro;
+    const eixo = criar('div','','eixo');
+    eixo.append(criar('h3','Hora'));
+    for(let h=primeiro; h<ultimo; h++) eixo.append(criar('div',String(h).padStart(2,'0')+'h'));
+    const colunas = Object.entries(dias).filter(([dia])=>diaUtil.includes(dia)||eventosSemana.some(e=>e.dia===dia));
+    $('semana').style.setProperty('--dias',colunas.length);
+    $('semana').replaceChildren(eixo,...colunas.map(([dia,nome])=>{
+      const coluna=criar('div','','coluna');
+      coluna.append(criar('h3',nome.replace('-feira','')));
+      const trilha=criar('div','','trilha');
+      trilha.style.height=(alturas*40)+'px';
+      for(const e of eventosSemana.filter(e=>e.dia===dia)){
+        const bloco=criar('div','',e.nome?'aula':'ocupado');
+        bloco.style.top=((minuto(e.inicio)/60-primeiro)*40)+'px';
+        bloco.style.height=((minuto(e.fim)-minuto(e.inicio))*40/60)+'px';
+        bloco.title=(e.nome??'Estágio')+' · '+faixa(e);
+        bloco.append(criar('b',e.nome??'Estágio'),criar('small',e.inicio+'–'+e.fim));
+        trilha.append(bloco);
+      }
+      coluna.append(trilha);
       return coluna;
     }));
     $('bloqueios').replaceChildren(...bloqueios.map(b => botao('Remover ' + faixa(b), () => {
@@ -82,6 +101,7 @@ function iniciar({ curriculo, oferta, cenarios }) {
         const link = criar('a', t.situacao === 'confirmada_zeppelin' ? 'Fonte: Zeppelin' : 'Fonte do registro');
         link.href = t.fonte;
         card.append(link);
+        if (t.conferencia_decom?.situacao === 'divergencia_pendente_de_esclarecimento') card.append(criar('small', 'Divergência entre fontes pendente de esclarecimento. Horário exibido conforme o Zeppelin.'));
         if (t.situacao === 'confirmada_decom_cruzamento_zeppelin_pendente') card.append(criar('small', 'Confirmada pelo DECOM · conferência no Zeppelin pendente'));
         if (resultado.status === 'compativel') {
           const selecionada = escolhidas.includes(t);

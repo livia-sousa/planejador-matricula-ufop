@@ -34,3 +34,8 @@ O GET ao Zeppelin com origem `https://livia-sousa.github.io` respondeu HTTP
 formulário POST com estado de sessão. A versão atual usa os JSONs da
 própria origem para atualizar a oferta mediante publicação de nova versão.
 O semestre, a versão e as fontes são identificados no site.
+
+## Versão semanal vinho e publicação
+Em 28/11/2026, a página pública abriu sem login e mostrou a oferta 2026/2 da versão anterior. O teste público selecionou Estágio e adicionou MTM112, turma 2. A versão deste pacote usa a revisão do Zeppelin indicada por dados/oferta-atual.json. As três capturas da monografia correspondem a esta versão executada localmente.
+
+Para publicar, extraia o ZIP e envie o conteúdo da pasta diretamente à raiz da branch main, preservando dados/ e docs/. Faça commit e aguarde o deploy em Actions. Pages já está configurado para main e /(root). Abra uma janela privada e confira o cabeçalho Planejador semanal, o semestre 2026/2 e a turma 2 no calendário após selecionar Estágio.

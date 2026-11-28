@@ -1,0 +1,110 @@
+[
+  {
+    "codigo": "BCC137",
+    "turma": "1",
+    "resultado_esperado": "compatível",
+    "regra": "BCC201 concluída e agenda livre.",
+    "resultado_observado": "Cabe na grade",
+    "cenario": "Reprovação",
+    "situacao": "Aprovado"
+  },
+  {
+    "codigo": "BCC137",
+    "turma": "2",
+    "resultado_esperado": "compatível",
+    "regra": "BCC201 concluída e agenda livre.",
+    "resultado_observado": "Cabe na grade",
+    "cenario": "Reprovação",
+    "situacao": "Aprovado"
+  },
+  {
+    "codigo": "BCC137",
+    "turma": "3",
+    "resultado_esperado": "compatível",
+    "regra": "BCC201 concluída e agenda livre.",
+    "resultado_observado": "Cabe na grade",
+    "cenario": "Reprovação",
+    "situacao": "Aprovado"
+  },
+  {
+    "codigo": "BCC137",
+    "turma": "4",
+    "resultado_esperado": "compatível",
+    "regra": "BCC201 concluída e agenda livre.",
+    "resultado_observado": "Cabe na grade",
+    "cenario": "Reprovação",
+    "situacao": "Aprovado"
+  },
+  {
+    "codigo": "BCC138",
+    "turma": "11",
+    "resultado_esperado": "bloqueada por pré-requisito",
+    "regra": "BCC137 ainda não foi concluída.",
+    "resultado_observado": "Pré-requisito pendente: BCC137",
+    "cenario": "Reprovação",
+    "situacao": "Aprovado"
+  },
+  {
+    "codigo": "BCC203",
+    "turma": "11",
+    "resultado_esperado": "bloqueada por pré-requisito",
+    "regra": "BCC137 ainda não foi concluída.",
+    "resultado_observado": "Pré-requisito pendente: BCC137",
+    "cenario": "Reprovação",
+    "situacao": "Aprovado"
+  },
+  {
+    "codigo": "MTM112",
+    "turma": "1",
+    "resultado_esperado": "conflito",
+    "regra": "Somente o encontro de segunda se sobrepõe ao estágio. O de quarta segue livre.",
+    "resultado_observado": "Conflito com estágio: segunda-feira, 15:30–16:30 (aula 15:20–17:00)",
+    "cenario": "Estágio",
+    "situacao": "Aprovado"
+  },
+  {
+    "codigo": "MTM112",
+    "turma": "2",
+    "resultado_esperado": "compatível",
+    "regra": "MTM131 concluída e nenhum encontro coincide com o estágio.",
+    "resultado_observado": "Cabe na grade",
+    "cenario": "Estágio",
+    "situacao": "Aprovado"
+  },
+  {
+    "codigo": "MTM112",
+    "turma": "3",
+    "resultado_esperado": "compatível",
+    "regra": "MTM131 concluída e nenhum encontro coincide com o estágio.",
+    "resultado_observado": "Cabe na grade",
+    "cenario": "Estágio",
+    "situacao": "Aprovado"
+  },
+  {
+    "codigo": "MTM112",
+    "turma": "4",
+    "resultado_esperado": "compatível",
+    "regra": "MTM131 concluída e nenhum encontro coincide com o estágio.",
+    "resultado_observado": "Cabe na grade",
+    "cenario": "Estágio",
+    "situacao": "Aprovado"
+  },
+  {
+    "codigo": "BCC463",
+    "turma": "11",
+    "resultado_esperado": "conflito",
+    "regra": "BCC137 e 720 horas atendidos. Os dois encontros coincidem com MTM112 turma 1.",
+    "resultado_observado": "Conflito com MTM112, turma 1: segunda-feira, 15:20–17:00 | Conflito com MTM112, turma 1: quarta-feira, 15:20–17:00",
+    "cenario": "Eletiva",
+    "situacao": "Aprovado"
+  },
+  {
+    "codigo": "BCC466",
+    "turma": "11",
+    "resultado_esperado": "compatível",
+    "regra": "BCC137 e 720 horas atendidos. Nenhum encontro coincide com MTM112 turma 1.",
+    "resultado_observado": "Cabe na grade",
+    "cenario": "Eletiva",
+    "situacao": "Aprovado"
+  }
+]
