@@ -1,12 +1,12 @@
 # Planejador de matrícula · Ciência da Computação da UFOP
 
 Protótipo estático para o recorte do currículo 5 definido no Dia 1.
-Inclui 8 disciplinas e 12 turmas de 2026/2, com procedência por turma.
+O histórico inclui as 41 obrigatórias dos oito períodos da matriz 2026/1 e duas eletivas do recorte. A oferta versionada contém 12 turmas de seis disciplinas em 2026/2. A seleção por período é um registro de aprovações; as turmas são adicionadas separadamente ao calendário.
 
 ## Executar e verificar
 
 Na raiz, execute `python3 -m http.server 8000` e acesse
-http://localhost:8000/. Use o seletor de cenários para reproduzir
+http://localhost:8000/. Para reproduzir os testes, abra http://localhost:8000/?modo=demonstracao e use o seletor de perfis para carregar
 reprovação, estágio ou eletiva. Testes das regras: `node docs/testes.mjs`.
 
 ## Atualizar a oferta
@@ -35,7 +35,5 @@ formulário POST com estado de sessão. A versão atual usa os JSONs da
 própria origem para atualizar a oferta mediante publicação de nova versão.
 O semestre, a versão e as fontes são identificados no site.
 
-## Versão semanal vinho e publicação
-Em 28/11/2026, a página pública abriu sem login e mostrou a oferta 2026/2 da versão anterior. O teste público selecionou Estágio e adicionou MTM112, turma 2. A versão deste pacote usa a revisão do Zeppelin indicada por dados/oferta-atual.json. As três capturas da monografia correspondem a esta versão executada localmente.
-
-Para publicar, extraia o ZIP e envie o conteúdo da pasta diretamente à raiz da branch main, preservando dados/ e docs/. Faça commit e aguarde o deploy em Actions. Pages já está configurado para main e /(root). Abra uma janela privada e confira o cabeçalho Planejador semanal, o semestre 2026/2 e a turma 2 no calendário após selecionar Estágio.
+## Planejamento por período
+O histórico, horas, estágio e grade ficam salvos neste navegador. As escolhas de turmas e bloqueios são restauradas para a mesma versão da oferta. O modo de demonstração fica separado do planejamento pessoal. Para publicar esta versão, envie o conteúdo do ZIP à raiz da branch main preservando as pastas. Abra o Pages em janela privada e confira o painel Meu histórico. As capturas antigas do TCC documentam a interface anterior.

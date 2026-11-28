@@ -27,12 +27,13 @@ export async function lerJson(caminho) {
 }
 
 export async function carregarBase() {
-  const [curriculo, indice, cenarios] = await Promise.all([
+  const [curriculo, indice, cenarios, historico] = await Promise.all([
     lerJson('./dados/curriculo-recorte.json'),
     lerJson('./dados/oferta-atual.json'),
-    lerJson('./dados/cenarios.json')
+    lerJson('./dados/cenarios.json'),
+    lerJson('./dados/historico-obrigatorias.json')
   ]);
   if (!/^oferta-\d{4}-[12](?:-[\w-]+)?\.json$/.test(indice.arquivo)) throw new Error('Índice da oferta inválido.');
   const oferta = validarOferta(await lerJson('./dados/' + indice.arquivo), curriculo.disciplinas);
-  return { curriculo, oferta, cenarios };
+  return { curriculo, oferta, cenarios, historico };
 }

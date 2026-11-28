@@ -1,0 +1,212 @@
+{
+  "curriculo": 5,
+  "edicao": "2026/1",
+  "fonte": "Matriz do currículo 5, PROGRAD/UFOP, página 1",
+  "disciplinas": [
+    {
+      "codigo": "BCC109",
+      "nome": "Eletrônica para computação",
+      "periodo": 1
+    },
+    {
+      "codigo": "BCC201",
+      "nome": "Introdução à programação",
+      "periodo": 1
+    },
+    {
+      "codigo": "BCC501",
+      "nome": "Introdução à ciência da computação",
+      "periodo": 1
+    },
+    {
+      "codigo": "MTM122",
+      "nome": "Cálculo diferencial e integral I",
+      "periodo": 1
+    },
+    {
+      "codigo": "MTM131",
+      "nome": "Geometria analítica e cálculo vetorial",
+      "periodo": 1
+    },
+    {
+      "codigo": "BCC101",
+      "nome": "Matemática discreta I",
+      "periodo": 2
+    },
+    {
+      "codigo": "BCC136",
+      "nome": "Organização de computadores",
+      "periodo": 2
+    },
+    {
+      "codigo": "BCC137",
+      "nome": "Estrutura de dados I",
+      "periodo": 2
+    },
+    {
+      "codigo": "BCC324",
+      "nome": "Interação humano-computador",
+      "periodo": 2
+    },
+    {
+      "codigo": "EAD700",
+      "nome": "Prática de leitura e produção de textos",
+      "periodo": 2
+    },
+    {
+      "codigo": "MTM123",
+      "nome": "Cálculo diferencial e integral II",
+      "periodo": 2
+    },
+    {
+      "codigo": "BCC102",
+      "nome": "Matemática discreta II",
+      "periodo": 3
+    },
+    {
+      "codigo": "BCC111",
+      "nome": "Programação funcional",
+      "periodo": 3
+    },
+    {
+      "codigo": "BCC138",
+      "nome": "Programação orientada a objetos",
+      "periodo": 3
+    },
+    {
+      "codigo": "BCC203",
+      "nome": "Estrutura de dados II",
+      "periodo": 3
+    },
+    {
+      "codigo": "BCC263",
+      "nome": "Arquitetura de computadores",
+      "periodo": 3
+    },
+    {
+      "codigo": "MTM112",
+      "nome": "Introdução à álgebra linear",
+      "periodo": 3
+    },
+    {
+      "codigo": "BCC105",
+      "nome": "Cálculo numérico",
+      "periodo": 4
+    },
+    {
+      "codigo": "BCC112",
+      "nome": "Engenharia de software I",
+      "periodo": 4
+    },
+    {
+      "codigo": "BCC139",
+      "nome": "Banco de dados I",
+      "periodo": 4
+    },
+    {
+      "codigo": "BCC204",
+      "nome": "Teoria dos grafos",
+      "periodo": 4
+    },
+    {
+      "codigo": "BCC264",
+      "nome": "Sistemas operacionais",
+      "periodo": 4
+    },
+    {
+      "codigo": "EST202",
+      "nome": "Estatística e probabilidade",
+      "periodo": 4
+    },
+    {
+      "codigo": "BCC107",
+      "nome": "Introdução à otimização",
+      "periodo": 5
+    },
+    {
+      "codigo": "BCC113",
+      "nome": "Introdução ao aprendizado de máquina",
+      "periodo": 5
+    },
+    {
+      "codigo": "BCC114",
+      "nome": "Engenharia de software II",
+      "periodo": 5
+    },
+    {
+      "codigo": "BCC241",
+      "nome": "Projeto e análise de algoritmos",
+      "periodo": 5
+    },
+    {
+      "codigo": "BCC244",
+      "nome": "Teoria da computação",
+      "periodo": 5
+    },
+    {
+      "codigo": "BCC361",
+      "nome": "Redes de computadores",
+      "periodo": 5
+    },
+    {
+      "codigo": "BCC115",
+      "nome": "Sistemas distribuídos",
+      "periodo": 6
+    },
+    {
+      "codigo": "BCC116",
+      "nome": "Inteligência artificial",
+      "periodo": 6
+    },
+    {
+      "codigo": "BCC141",
+      "nome": "Processamento digital de imagens",
+      "periodo": 6
+    },
+    {
+      "codigo": "BCC328",
+      "nome": "Construção de compiladores I",
+      "periodo": 6
+    },
+    {
+      "codigo": "BCC502",
+      "nome": "Metodologia científica em ciência da computação",
+      "periodo": 6
+    },
+    {
+      "codigo": "BCC117",
+      "nome": "Monografia I",
+      "periodo": 7
+    },
+    {
+      "codigo": "BCC118",
+      "nome": "Eventos para ciência da computação",
+      "periodo": 7
+    },
+    {
+      "codigo": "BCC119",
+      "nome": "Informática e sociedade",
+      "periodo": 7
+    },
+    {
+      "codigo": "BCC327",
+      "nome": "Computação gráfica",
+      "periodo": 7
+    },
+    {
+      "codigo": "BCC120",
+      "nome": "Monografia II",
+      "periodo": 8
+    },
+    {
+      "codigo": "DIR260",
+      "nome": "Direito da informática",
+      "periodo": 8
+    },
+    {
+      "codigo": "FIL823",
+      "nome": "Introdução à história da filosofia",
+      "periodo": 8
+    }
+  ]
+}

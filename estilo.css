@@ -12,3 +12,14 @@
 #erro{color:#842b27}
 header{display:flex;align-items:center;gap:28px;padding:18px 4%;background:#741638;border:0}header h1{font:600 clamp(24px,3vw,39px) Georgia;margin:0}header p{font-size:14px}header span{margin-left:auto}main{max-width:1560px;padding:22px 3%}.layout{grid-template-columns:260px minmax(0,1fr);gap:20px}.layout>div{min-width:0}section{border-radius:9px}.fonte{display:grid;background:#fff9fb}.fonte p{font-weight:650;color:#761b3d;font-size:14px}.fonte select,aside .filtros>*{width:100%}#semana{display:grid;grid-template-columns:44px repeat(var(--dias),minmax(100px,1fr));gap:0;border:1px solid var(--linha);border-radius:6px}.coluna,.eixo{border-right:1px solid var(--linha)}#semana h3{font:600 14px system-ui;text-transform:capitalize;height:32px;text-align:center;background:#f4edee;margin:0;padding:6px}.eixo>div{height:40px;color:#735d69;font-size:12px;text-align:center;border-top:1px solid var(--linha);padding-top:3px}.trilha{position:relative;background:repeating-linear-gradient(to bottom,#e8dfe3 0 1px,#fff 1px 40px)}.trilha .aula,.trilha .ocupado{position:absolute;left:2px;right:2px;margin:0;padding:2px 5px;overflow:hidden;font-size:12px;border-left:3px solid #83608c;background:#f1e4f5}.trilha .ocupado{background:repeating-linear-gradient(135deg,#eee9e6 0 6px,#e4dfdc 6px 10px);border-color:#8b7467}.trilha small{display:block}.disc{padding:.6rem}.turma{display:inline-block;vertical-align:top;width:min(100%,350px);margin:.35rem .4rem .15rem 0}.turma small,.turma a{font-size:12px}
 @media(max-width:800px){header{flex-wrap:wrap;gap:6px 16px}.layout{display:flex;flex-direction:column}.layout>div{order:0;display:contents}.layout>div>section:first-child{order:-1}.layout aside{order:0}.layout>div>section:last-child{order:1}.layout>*{width:100%}#semana{grid-template-columns:32px repeat(var(--dias),minmax(66px,1fr))}#semana h3{font-size:11px}.trilha .aula,.trilha .ocupado{font-size:10px}.fonte{margin-top:0}}
+
+[hidden]{display:none!important}
+#concluidas{max-height:none;overflow:visible;margin:0 0 1rem}
+#concluidas details{border-top:1px solid var(--linha);margin:0}
+#concluidas summary{padding:.6rem .15rem;font-weight:650}
+#concluidas summary small{float:right;font-weight:500;color:#74465a}
+#concluidas label{display:flex;align-items:baseline;gap:.4rem;padding:.4rem .2rem}
+#concluidas input{accent-color:var(--vinho)}
+#fonte{font-weight:600}
+#semana{margin-top:.8rem}
+#oferta{scroll-margin-top:.75rem}
