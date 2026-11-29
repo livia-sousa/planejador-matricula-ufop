@@ -4,19 +4,47 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Planejador de matrícula · UFOP</title>
 <link rel="stylesheet" href="estilo.css">
-<header><p>Ciência da Computação · UFOP</p><h1>Planejador semanal</h1><span id="fonte">Carregando oferta…</span></header>
+<header><p>Ciência da Computação · UFOP</p><h1>Planejador de matrícula</h1><span id="fonte">Carregando oferta…</span></header>
 <main>
   <p id="erro" role="alert" hidden></p>
   
-  <div class="layout">
+  <section class="seletor-curriculo">
+    <label for="curriculo">Qual é o seu currículo?</label>
+    <select id="curriculo" disabled>
+      <option value="" disabled selected>Selecione seu currículo</option>
+      <option value="4">Currículo 4</option>
+      <option value="5">Currículo 5</option>
+    </select>
+  </section>
+  <div class="layout" id="planejamento" hidden>
     <aside><section id="demonstracao" hidden><label>Perfil de demonstração <select id="cenario"><option value="">Configuração manual</option></select></label></section>
-      <section><h2>Meu histórico</h2><p>Marque as disciplinas em que você foi aprovado. Deixe desmarcadas as que faltam.</p><div id="concluidas"></div><label>Horas integralizadas <input id="horas" type="number" min="0" value="0"></label>
-      <small>Use o total do seu histórico acadêmico.</small></section>
+      <section><h2>Meu histórico</h2><p>Marque as disciplinas já concluídas.</p><div class="progresso-curso">
+        <div class="progresso-topo"><span>Progresso no curso</span><strong id="percentualCurso"></strong></div>
+        <progress id="progressoCurso" aria-label="Carga horária integralizada"></progress>
+        <small id="totalHoras" role="status"></small>
+      </div><div id="concluidas"></div><label>Outras horas já integralizadas <input id="horas" type="number" min="0" value="0"></label>
+      <small>Inclua somente horas reconhecidas no histórico que ainda não entraram na soma das disciplinas marcadas.</small></section>
       <section><h2>Horários de estágio</h2><form id="bloquear"><label>Dia <select id="dia"><option value="todos">Segunda a sexta</option></select></label><div class="intervalo"><label>De <input id="inicio" type="time" required value="13:00"></label><label>Até <input id="fim" type="time" required value="18:00"></label></div><button>Bloquear horário</button><p id="mensagem" role="status"></p></form><div id="bloqueios"></div></section>
-    <section><h2>Filtrar disciplinas</h2><div class="filtros"><input id="busca" aria-label="Buscar disciplina" placeholder="Busque por nome ou código"><select id="filtro" aria-label="Tipo de disciplina"><option value="">Todas</option><option>Obrigatória</option><option>Eletiva</option></select></div></section></aside>
+      <section><h2>Outros compromissos</h2>
+        <form id="compromisso">
+          <label>Nome <input id="nomeCompromisso" required maxlength="80" placeholder="Ex.: Academia"></label>
+          <label>Dia <select id="diaCompromisso"><option value="todos">Segunda a sexta</option></select></label>
+          <div class="intervalo"><label>De <input id="inicioCompromisso" type="time" required></label>
+            <label>Até <input id="fimCompromisso" type="time" required></label></div>
+          <button>Bloquear compromisso</button>
+          <p id="mensagemCompromisso" role="status"></p>
+        </form>
+        <div id="compromissos"></div>
+      </section>
+    </aside>
     <div>
-      <section><h2>Minha semana de aulas</h2><p id="resumo" role="status"></p><a href="#oferta">Escolher turmas ↓</a><div id="semana"></div></section>
-      <section id="oferta"><h2>Turmas para a minha grade</h2><p id="cobertura"></p><div id="lista"></div></section>
+      <section class="grade">
+        <div class="grade-topo"><div><h2>Grade de horários</h2><p id="resumo" role="status"></p></div>
+          <div class="grade-acoes"><a class="grade-acao" href="#oferta">Escolher disciplinas ↓</a>
+            <button id="baixarGrade" type="button" disabled>Baixar grade</button></div></div>
+        <div id="semana" aria-label="Calendário semanal" tabindex="0"></div>
+      </section>
+      <section id="oferta"><h2>Disciplinas</h2><p id="cobertura" role="status"></p><div class="filtros"><input id="busca" aria-label="Buscar disciplina" placeholder="Busque por nome ou código"><select id="filtro" aria-label="Tipo de disciplina"><option value="">Todas</option><option>Obrigatória</option><option>Eletiva</option><option id="filtroFacultativas">Facultativa</option></select></div><label class="simular"><input type="checkbox" id="somenteHorarios"> Simular somente horários</label><small>Permite experimentar turmas com pré-requisito pendente. Os conflitos de horário continuam bloqueados.</small><div id="lista"></div></section>
     </div>
   </div>
 </main>

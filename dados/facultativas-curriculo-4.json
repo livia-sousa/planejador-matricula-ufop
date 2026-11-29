@@ -1,0 +1,116 @@
+{
+  "semestre": "2026/2",
+  "disciplinas": [
+    {
+      "codigo": "BCC113",
+      "nome": "Introdução ao Aprendizado de Máquina",
+      "docente": "Luiz Carlos Bambirra Torres",
+      "local": "ICEB",
+      "turma": "11",
+      "encontros": null,
+      "chs": 60
+    },
+    {
+      "codigo": "BCC124",
+      "nome": "Redes Complexas",
+      "docente": "Vander Luis de Souza Freitas",
+      "local": "ICEB",
+      "turma": "11",
+      "encontros": null,
+      "chs": 60
+    },
+    {
+      "codigo": "BCC128",
+      "nome": "Inteligência Artificial Explicável",
+      "docente": "Rafael Alves Bonfim de Queiroz",
+      "local": "ICEB",
+      "turma": "11",
+      "encontros": null,
+      "chs": 60
+    },
+    {
+      "codigo": "BCC132",
+      "nome": "Divulgação Científica",
+      "docente": "Valéria de Carvalho Santos",
+      "local": "ICEB",
+      "turma": "11",
+      "encontros": null,
+      "chs": 120
+    },
+    {
+      "codigo": "BIA102",
+      "nome": "Inteligência Artificial Clássica",
+      "docente": "Luiz Carlos Bambirra Torres",
+      "local": "ICEB",
+      "turma": "11",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "08:20",
+          "fim": "10:10"
+        },
+        {
+          "dia": "qua",
+          "inicio": "08:20",
+          "fim": "10:10"
+        }
+      ],
+      "chs": 60
+    },
+    {
+      "codigo": "BIA104",
+      "nome": "Introdução à Ciência de Dados",
+      "docente": "Daniel Ludovico Guidoni",
+      "local": "ICEB",
+      "turma": "11",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "15:20",
+          "fim": "17:00"
+        },
+        {
+          "dia": "qui",
+          "inicio": "15:20",
+          "fim": "17:00"
+        }
+      ],
+      "chs": 60
+    },
+    {
+      "codigo": "BCC109",
+      "nome": "Eletrônica para Computação",
+      "referencia": "BCC265",
+      "docente": "Fernando Cortez Sica / Racyus Delano Garcia Pacífico",
+      "local": "ICEB"
+    },
+    {
+      "codigo": "BCC111",
+      "nome": "Programação Funcional",
+      "referencia": "BCC222",
+      "docente": "José Romildo Malaquias",
+      "local": "ICEB"
+    },
+    {
+      "codigo": "BCC136",
+      "nome": "Organização de Computadores",
+      "referencia": "BCC266",
+      "docente": "Joubert de Castro Lima",
+      "local": null
+    },
+    {
+      "codigo": "BCC137",
+      "nome": "Estrutura de Dados I",
+      "referencia": "BCC202",
+      "docente": null,
+      "local": "ICEB"
+    },
+    {
+      "codigo": "BCC138",
+      "nome": "Programação Orientada a Objetos",
+      "referencia": "BCC221",
+      "docente": "Guillermo Camara Chavez",
+      "local": "ICEB"
+    }
+  ]
+}

@@ -23,3 +23,48 @@ header{display:flex;align-items:center;gap:28px;padding:18px 4%;background:#7416
 #fonte{font-weight:600}
 #semana{margin-top:.8rem}
 #oferta{scroll-margin-top:.75rem}
+
+.seletor-curriculo{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+.seletor-curriculo label{font-weight:650}
+#concluidas .progresso-periodo{float:none;display:block;margin:.25rem 0 0 1.2rem}
+.marcar-periodo{font-size:.85rem;margin:0 0 .4rem}
+
+:root{background:#f7f5f6;color:#2c2027;--vinho:#741638;--linha:#e9dfe4}
+header{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:1rem;padding:1.4rem 4%;background:#741638}
+header h1{text-align:center;letter-spacing:-.025em}
+header span{justify-self:end;text-align:right;font-size:.85rem;margin:0}
+main{padding-top:1.5rem}
+.layout{grid-template-columns:290px minmax(0,1fr)}
+section{border-radius:14px;padding:1.15rem;box-shadow:0 3px 12px #431b2e08}
+.seletor-curriculo{padding:.7rem 1.15rem}
+.progresso-curso{padding:.8rem;margin:.9rem 0 1rem;border-radius:10px;background:#f7edf1;color:#692440}
+.progresso-topo,.grade-topo{display:flex;align-items:center;justify-content:space-between;gap:.75rem}
+.progresso-topo{font-size:.8rem;font-weight:650}
+#percentualCurso{font-size:1.1rem}
+#progressoCurso{width:100%;height:.55rem;display:block;margin:.55rem 0;appearance:none;border:0;border-radius:10px;overflow:hidden;background:#e7d6de;accent-color:var(--vinho)}
+#progressoCurso::-webkit-progress-bar{background:#e7d6de}
+#progressoCurso::-webkit-progress-value{background:var(--vinho)}
+#progressoCurso::-moz-progress-bar{background:var(--vinho)}
+.grade-topo{flex-wrap:wrap}
+.grade-topo h2{margin:0}
+#resumo{margin:.35rem 0 0;color:#694f5c;font-size:.9rem}
+.grade-acao{display:inline-block;background:#f5eaf0;padding:.6rem .8rem;border-radius:8px;font-weight:650;text-decoration:none;font-size:.88rem}
+.grade-acao:hover{background:#eddae4}
+:focus-visible{outline:2px solid #973b66;outline-offset:2px}
+#semana{margin-top:1.05rem;border-radius:10px}
+#semana h3{background:#f5edf1;color:#5c2941}
+.trilha .aula{background:#f2e5ef;border-color:#99476c;color:#492338}
+.trilha .ocupado{background:repeating-linear-gradient(135deg,#f0ecea 0 6px,#eae4e1 6px 10px)}
+@media(max-width:850px){header{grid-template-columns:1fr;text-align:center;gap:.35rem}header h1{grid-row:1}header span{justify-self:center;text-align:center}}
+@media(max-width:430px){section{padding:.85rem}.grade-acao{padding:.45rem .65rem}}
+
+#oferta .filtros{margin:.8rem 0 1rem}
+#oferta .filtros input{flex:1 1 15rem;min-width:0}
+#oferta .filtros select{flex:0 1 auto}
+
+.grade-acoes{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+#baixarGrade:disabled{opacity:.55;cursor:default}
+#compromisso label{margin-bottom:.4rem}
+#nomeCompromisso,#concluidas input[type=search]{width:100%}
+#concluidas input[type=search]{margin-bottom:.5rem}
+#compromissos button{margin:.2rem 0}

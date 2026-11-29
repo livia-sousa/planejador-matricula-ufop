@@ -1,0 +1,3552 @@
+{
+  "semestre": "2026/2",
+  "cobertura": "Códigos do currículo 5 localizados nas tabelas departamentais consultadas",
+  "turmas": [
+    {
+      "codigo": "BCC101",
+      "turma": "21",
+      "departamento": "DECOM",
+      "horario_original": "SEG 15:20-17:00(T) / QUA 15:20-17:00(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Ivair Ramos Silva"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC101",
+      "turma": "22",
+      "departamento": "DECOM",
+      "horario_original": "TER 10:10-12:00(T) / QUI 10:10-12:00(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Karla Alexsandra de Souza Joriatti"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC102",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "SEG 13:30-15:10(T) / QUA 13:30-15:10(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Rafael Alves Bonfim de Queiroz"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC105",
+      "turma": "1",
+      "departamento": "DECOM",
+      "horario_original": "TER 10:10-12:00(T) / QUI 10:10-12:00(P)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Andrea Gomes Campos"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC105",
+      "turma": "2",
+      "departamento": "DECOM",
+      "horario_original": "TER 19:00-20:40(T) / QUI 21:00-22:40(P)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "19:00",
+          "fim": "20:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Karla Alexsandra de Souza Joriatti"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC105",
+      "turma": "3",
+      "departamento": "DECOM",
+      "horario_original": "QUA 10:10-12:00(T) / SEX 10:10-12:00(P)",
+      "encontros": [
+        {
+          "dia": "qua",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "sex",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Luis Gustavo de Oliveira Miranda"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC109",
+      "turma": "1",
+      "departamento": "DECOM",
+      "horario_original": "SEG 15:20-17:00(P) / TER 13:30-15:10(T) / QUI 13:30-15:10(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "P"
+        },
+        {
+          "dia": "ter",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Fernando Cortez Sica",
+          "Racyus Delano Garcia Pacífico"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC109",
+      "turma": "2",
+      "departamento": "DECOM",
+      "horario_original": "SEG 17:10-18:50(P) / TER 13:30-15:10(T) / QUI 13:30-15:10(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "17:10",
+          "fim": "18:50",
+          "tipo": "P"
+        },
+        {
+          "dia": "ter",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Fernando Cortez Sica",
+          "Racyus Delano Garcia Pacífico"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC111",
+      "turma": "21",
+      "departamento": "DECOM",
+      "horario_original": "SEG 08:20-10:10(T) / QUA 08:20-10:10(P)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "José Romildo Malaquias"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC111",
+      "turma": "22",
+      "departamento": "DECOM",
+      "horario_original": "SEG 08:20-10:10(T) / QUA 10:10-12:00(P)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "José Romildo Malaquias"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC113",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "SEG 10:10-12:00(T) / QUA 10:10-12:00(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Luiz Carlos Bambirra Torres"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+        "local": "ICEB"
+      }
+    },
+    {
+      "codigo": "BCC124",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "TER 17:10-18:50(T) / QUI 17:10-18:50(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "17:10",
+          "fim": "18:50",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "17:10",
+          "fim": "18:50",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Vander Luis de Souza Freitas"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+        "local": "ICEB"
+      }
+    },
+    {
+      "codigo": "BCC128",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "SEG 17:10-18:50(T) / QUA 17:10-18:50(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "17:10",
+          "fim": "18:50",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "17:10",
+          "fim": "18:50",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Rafael Alves Bonfim de Queiroz"
+        ],
+        "local": "ICEB",
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC132",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "TER 13:30-15:10(P) / QUI 13:30-15:10(P) / SEX 19:00-22:40(P)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "P"
+        },
+        {
+          "dia": "qui",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "P"
+        },
+        {
+          "dia": "sex",
+          "inicio": "19:00",
+          "fim": "22:40",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Valéria de Carvalho Santos"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+        "local": "ICEB"
+      }
+    },
+    {
+      "codigo": "BCC136",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "TER 13:30-15:10(T) / QUI 13:30-15:10(P)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Joubert de Castro Lima"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC137",
+      "turma": "1",
+      "departamento": "DECOM",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "situacao": "confirmada_zeppelin",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "ter",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "P"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "horario_original": "TER 10:10-12:00(T) / TER 15:20-17:00(P) / QUI 10:10-12:00(T)",
+      "conferencia_decom": {
+        "fonte": "https://decom.ufop.br/decom/decom.wsgi/ensino/disciplina/bcc137/2026-2",
+        "encontros": [
+          {
+            "dia": "ter",
+            "inicio": "10:10",
+            "fim": "11:50"
+          },
+          {
+            "dia": "ter",
+            "inicio": "15:20",
+            "fim": "17:00"
+          },
+          {
+            "dia": "qui",
+            "inicio": "10:10",
+            "fim": "11:50"
+          }
+        ],
+        "situacao": "divergencia_pendente_de_esclarecimento"
+      },
+      "docentes": {
+        "nomes": [
+          "Carlos Frederico Marcelo da Cunha Cavalcanti"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC137",
+      "turma": "2",
+      "departamento": "DECOM",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "situacao": "confirmada_zeppelin",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "P"
+        }
+      ],
+      "horario_original": "TER 10:10-12:00(T) / QUI 10:10-12:00(T) / QUI 15:20-17:00(P)",
+      "conferencia_decom": {
+        "fonte": "https://decom.ufop.br/decom/decom.wsgi/ensino/disciplina/bcc137/2026-2",
+        "encontros": [
+          {
+            "dia": "ter",
+            "inicio": "10:10",
+            "fim": "11:50"
+          },
+          {
+            "dia": "qui",
+            "inicio": "10:10",
+            "fim": "11:50"
+          },
+          {
+            "dia": "qui",
+            "inicio": "15:20",
+            "fim": "17:00"
+          }
+        ],
+        "situacao": "divergencia_pendente_de_esclarecimento"
+      },
+      "docentes": {
+        "nomes": [
+          "Carlos Frederico Marcelo da Cunha Cavalcanti"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC137",
+      "turma": "3",
+      "departamento": "DECOM",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "situacao": "confirmada_zeppelin",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "P"
+        }
+      ],
+      "horario_original": "TER 10:10-12:00(T) / QUI 10:10-12:00(T) / QUI 15:20-17:00(P)",
+      "conferencia_decom": {
+        "fonte": "https://decom.ufop.br/decom/decom.wsgi/ensino/disciplina/bcc137/2026-2",
+        "encontros": [
+          {
+            "dia": "ter",
+            "inicio": "10:10",
+            "fim": "11:50"
+          },
+          {
+            "dia": "qui",
+            "inicio": "10:10",
+            "fim": "11:50"
+          },
+          {
+            "dia": "qui",
+            "inicio": "15:20",
+            "fim": "17:00"
+          }
+        ],
+        "situacao": "divergencia_pendente_de_esclarecimento"
+      },
+      "docentes": {
+        "nomes": [
+          "Anderson Almeida Ferreira",
+          "Pedro Henrique Lopes Silva",
+          "Racyus Delano Garcia Pacífico"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC137",
+      "turma": "4",
+      "departamento": "DECOM",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "situacao": "confirmada_zeppelin",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "17:10",
+          "fim": "18:50",
+          "tipo": "P"
+        }
+      ],
+      "horario_original": "TER 10:10-12:00(T) / QUI 10:10-12:00(T) / QUI 17:10-18:50(P)",
+      "conferencia_decom": {
+        "fonte": "https://decom.ufop.br/decom/decom.wsgi/ensino/disciplina/bcc137/2026-2",
+        "encontros": [
+          {
+            "dia": "ter",
+            "inicio": "10:10",
+            "fim": "11:50"
+          },
+          {
+            "dia": "qui",
+            "inicio": "10:10",
+            "fim": "11:50"
+          },
+          {
+            "dia": "qui",
+            "inicio": "17:10",
+            "fim": "18:50"
+          }
+        ],
+        "situacao": "divergencia_pendente_de_esclarecimento"
+      },
+      "docentes": {
+        "nomes": [
+          "Anderson Almeida Ferreira",
+          "Pedro Henrique Lopes Silva",
+          "Racyus Delano Garcia Pacífico"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC138",
+      "turma": "11",
+      "departamento": "DECOM",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "situacao": "confirmada_zeppelin",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        }
+      ],
+      "horario_original": "TER 15:20-17:00(T) / QUI 15:20-17:00(T)",
+      "conferencia_decom": {
+        "fonte": "https://decom.ufop.br/decom/decom.wsgi/ensino/disciplina/bcc138/2026-2",
+        "encontros": [
+          {
+            "dia": "ter",
+            "inicio": "15:20",
+            "fim": "17:00"
+          },
+          {
+            "dia": "qui",
+            "inicio": "15:20",
+            "fim": "17:00"
+          }
+        ],
+        "situacao": "coincidente"
+      },
+      "docentes": {
+        "nomes": [
+          "Guillermo Camara Chavez"
+        ],
+        "local": "ICEB",
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC201",
+      "turma": "51",
+      "departamento": "DECOM",
+      "horario_original": "TER 10:10-12:00(T) / QUA 15:20-17:00(P) / QUI 10:10-12:00(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "P"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Puca Huachi Vaz Penna",
+          "Pablo Luiz Araújo Munhoz"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC201",
+      "turma": "52",
+      "departamento": "DECOM",
+      "horario_original": "TER 10:10-12:00(T) / QUA 13:30-15:10(P) / QUI 10:10-12:00(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "P"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Puca Huachi Vaz Penna",
+          "Luiz Carlos Bambirra Torres"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC201",
+      "turma": "53",
+      "departamento": "DECOM",
+      "horario_original": "SEG 17:10-18:50(T) / TER 17:10-18:50(P) / QUA 17:10-18:50(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "17:10",
+          "fim": "18:50",
+          "tipo": "T"
+        },
+        {
+          "dia": "ter",
+          "inicio": "17:10",
+          "fim": "18:50",
+          "tipo": "P"
+        },
+        {
+          "dia": "qua",
+          "inicio": "17:10",
+          "fim": "18:50",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Pablo Luiz Araújo Munhoz"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC201",
+      "turma": "54",
+      "departamento": "DECOM",
+      "horario_original": "SEG 08:20-10:10(P) / TER 08:20-10:10(T) / QUI 08:20-10:10(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "P"
+        },
+        {
+          "dia": "ter",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "José Romildo Malaquias",
+          "Puca Huachi Vaz Penna"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC201",
+      "turma": "55",
+      "departamento": "DECOM",
+      "horario_original": "SEG 10:10-12:00(P) / TER 08:20-10:10(T) / QUI 08:20-10:10(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "P"
+        },
+        {
+          "dia": "ter",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "José Romildo Malaquias"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC203",
+      "turma": "11",
+      "departamento": "DECOM",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "situacao": "confirmada_zeppelin",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "horario_original": "TER 10:10-12:00(T) / QUI 10:10-12:00(T)",
+      "conferencia_decom": {
+        "fonte": "https://decom.ufop.br/decom/decom.wsgi/ensino/disciplina/bcc203/2026-2",
+        "encontros": [
+          {
+            "dia": "ter",
+            "inicio": "10:10",
+            "fim": "11:50"
+          },
+          {
+            "dia": "qui",
+            "inicio": "10:10",
+            "fim": "11:50"
+          }
+        ],
+        "situacao": "divergencia_pendente_de_esclarecimento"
+      },
+      "docentes": {
+        "nomes": [
+          "Guilherme Tavares de Assis"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC204",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "SEG 10:10-12:00(T) / QUA 10:10-12:00(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Marco Antonio Moreira de Carvalho"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC241",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "SEG 13:30-15:10(T) / QUA 13:30-15:10(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Anderson Almeida Ferreira"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC244",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "SEG 10:10-12:00(T) / QUA 10:10-12:00(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Rodrigo Geraldo Ribeiro"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC263",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "TER 13:30-15:10(T) / QUI 13:30-15:10(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Ricardo Augusto Rabelo Oliveira Morato"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC264",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "TER 13:30-15:10(T) / QUI 13:30-15:10(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Carlos Frederico Marcelo da Cunha Cavalcanti"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC321",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "TER 13:30-15:10(T) / QUI 13:30-15:10(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Guilherme Tavares de Assis"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC322",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "TER 15:20-17:00(T) / QUI 15:20-17:00(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Tiago Garcia de Senna Carneiro"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC323",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "SEG 08:20-10:10(T) / QUA 08:20-10:10(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Aline Norberta de Brito"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC324",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "SEG 10:10-12:00(T) / QUA 10:10-12:00(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Saul Emanuel Delabrida Silva"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC325",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "SEG 13:30-15:10(T) / QUA 13:30-15:10(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Carlos Henrique Gomes Ferreira"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC327",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "SEG 15:20-17:00(T) / QUA 15:20-17:00(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Rafael Alves Bonfim de Queiroz"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC328",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "SEG 08:20-10:10(T) / QUA 08:20-10:10(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Rodrigo Geraldo Ribeiro"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC342",
+      "turma": "21",
+      "departamento": "DECOM",
+      "horario_original": "TER 10:10-12:00(T) / QUI 10:10-12:00(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Gustavo Peixoto Silva"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC342",
+      "turma": "22",
+      "departamento": "DECOM",
+      "horario_original": "SEG 19:00-20:40(T) / QUA 21:00-22:40(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "19:00",
+          "fim": "20:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Gladston Juliano Prates Moreira"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC361",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "TER 10:10-12:00(T) / QUI 10:10-12:00(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Daniel Ludovico Guidoni"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC362",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "TER 10:10-12:00(T) / QUI 10:10-12:00(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Joubert de Castro Lima"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC392",
+      "turma": "1",
+      "departamento": "DECOM",
+      "horario_original": "SAB 08:20-12:00(P) / SAB 13:30-17:00(P)",
+      "encontros": [
+        {
+          "dia": "sab",
+          "inicio": "08:20",
+          "fim": "12:00",
+          "tipo": "P"
+        },
+        {
+          "dia": "sab",
+          "inicio": "13:30",
+          "fim": "17:00",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Aline Norberta de Brito",
+          "Anderson Almeida Ferreira",
+          "Andrea Gomes Campos",
+          "Euler Horta Marinho"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC392",
+      "turma": "2",
+      "departamento": "DECOM",
+      "horario_original": "SAB 08:20-12:00(P) / SAB 13:30-17:00(P)",
+      "encontros": [
+        {
+          "dia": "sab",
+          "inicio": "08:20",
+          "fim": "12:00",
+          "tipo": "P"
+        },
+        {
+          "dia": "sab",
+          "inicio": "13:30",
+          "fim": "17:00",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Anderson Almeida Ferreira",
+          "Daniel Ludovico Guidoni",
+          "Guilherme Tavares de Assis",
+          "Ivair Ramos Silva",
+          "Pablo Luiz Araújo Munhoz"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC392",
+      "turma": "3",
+      "departamento": "DECOM",
+      "horario_original": "SAB 08:20-12:00(P) / SAB 13:30-17:00(P)",
+      "encontros": [
+        {
+          "dia": "sab",
+          "inicio": "08:20",
+          "fim": "12:00",
+          "tipo": "P"
+        },
+        {
+          "dia": "sab",
+          "inicio": "13:30",
+          "fim": "17:00",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Anderson Almeida Ferreira",
+          "Pedro Henrique Lopes Silva",
+          "Puca Huachi Vaz Penna",
+          "Rafael Alves Bonfim de Queiroz",
+          "Reinaldo Silva Fortes",
+          "Rodrigo César Pedrosa Silva"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC392",
+      "turma": "4",
+      "departamento": "DECOM",
+      "horario_original": "SAB 08:20-12:00(P) / SAB 13:30-17:00(P)",
+      "encontros": [
+        {
+          "dia": "sab",
+          "inicio": "08:20",
+          "fim": "12:00",
+          "tipo": "P"
+        },
+        {
+          "dia": "sab",
+          "inicio": "13:30",
+          "fim": "17:00",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Anderson Almeida Ferreira",
+          "Jadson Castro Gertrudes",
+          "Rodrigo Geraldo Ribeiro",
+          "Valéria de Carvalho Santos",
+          "Vander Luis de Souza Freitas"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC392",
+      "turma": "5",
+      "departamento": "DECOM",
+      "horario_original": "SAB 08:20-12:00(P) / SAB 13:30-17:00(P)",
+      "encontros": [
+        {
+          "dia": "sab",
+          "inicio": "08:20",
+          "fim": "12:00",
+          "tipo": "P"
+        },
+        {
+          "dia": "sab",
+          "inicio": "13:30",
+          "fim": "17:00",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC392",
+      "turma": "6",
+      "departamento": "DECOM",
+      "horario_original": "SAB 08:20-12:00(P) / SAB 13:30-17:00(P)",
+      "encontros": [
+        {
+          "dia": "sab",
+          "inicio": "08:20",
+          "fim": "12:00",
+          "tipo": "P"
+        },
+        {
+          "dia": "sab",
+          "inicio": "13:30",
+          "fim": "17:00",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC393",
+      "turma": "1",
+      "departamento": "DECOM",
+      "horario_original": "SAB 15:20-22:40(P)",
+      "encontros": [
+        {
+          "dia": "sab",
+          "inicio": "15:20",
+          "fim": "22:40",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Anderson Almeida Ferreira",
+          "Guilherme Tavares de Assis",
+          "Valéria de Carvalho Santos"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC393",
+      "turma": "2",
+      "departamento": "DECOM",
+      "horario_original": "SAB 15:20-22:40(P)",
+      "encontros": [
+        {
+          "dia": "sab",
+          "inicio": "15:20",
+          "fim": "22:40",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Anderson Almeida Ferreira",
+          "Marco Antonio Moreira de Carvalho",
+          "Pablo Luiz Araújo Munhoz",
+          "Rodrigo Geraldo Ribeiro"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC393",
+      "turma": "3",
+      "departamento": "DECOM",
+      "horario_original": "SAB 15:20-22:40(P)",
+      "encontros": [
+        {
+          "dia": "sab",
+          "inicio": "15:20",
+          "fim": "22:40",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Anderson Almeida Ferreira",
+          "Rafael Alves Bonfim de Queiroz",
+          "Tiago Garcia de Senna Carneiro",
+          "Vander Luis de Souza Freitas"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC393",
+      "turma": "4",
+      "departamento": "DECOM",
+      "horario_original": "SAB 15:20-22:40(P)",
+      "encontros": [
+        {
+          "dia": "sab",
+          "inicio": "15:20",
+          "fim": "22:40",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Anderson Almeida Ferreira",
+          "Daniel Ludovico Guidoni",
+          "Eduardo José da Silva Luz",
+          "Reinaldo Silva Fortes"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC393",
+      "turma": "5",
+      "departamento": "DECOM",
+      "horario_original": "SAB 15:20-22:40(P)",
+      "encontros": [
+        {
+          "dia": "sab",
+          "inicio": "15:20",
+          "fim": "22:40",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Anderson Almeida Ferreira",
+          "Eduardo José da Silva Luz",
+          "Gladston Juliano Prates Moreira",
+          "Ivair Ramos Silva",
+          "Jadson Castro Gertrudes"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC406",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "QUA 13:30-15:10(T) / SEX 13:30-15:10(T)",
+      "encontros": [
+        {
+          "dia": "qua",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "sex",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Eduardo José da Silva Luz"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC407",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "SEG 15:20-17:00(T) / QUA 15:20-17:00(P)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Carlos Henrique Gomes Ferreira"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC425",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "QUA 15:20-17:00(T) / SEX 15:20-17:00(P)",
+      "encontros": [
+        {
+          "dia": "qua",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "sex",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Eduardo José da Silva Luz"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC441",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "TER 15:20-17:00(T) / QUI 15:20-17:00(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Guilherme Tavares de Assis"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC445",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "TER 17:10-18:50(T) / QUI 17:10-18:50(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "17:10",
+          "fim": "18:50",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "17:10",
+          "fim": "18:50",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Tiago Garcia de Senna Carneiro"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC461",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "QUA 15:20-17:00(T) / SEX 15:20-17:00(T)",
+      "encontros": [
+        {
+          "dia": "qua",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "sex",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Fernanda Sumika Hojo de Souza"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC463",
+      "turma": "11",
+      "departamento": "DECOM",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "situacao": "confirmada_zeppelin",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        }
+      ],
+      "horario_original": "SEG 15:20-17:00(T) / QUA 15:20-17:00(T)",
+      "conferencia_decom": {
+        "fonte": "https://decom.ufop.br/decom/decom.wsgi/ensino/disciplina/bcc463/2026-2",
+        "encontros": [
+          {
+            "dia": "seg",
+            "inicio": "15:20",
+            "fim": "17:00"
+          },
+          {
+            "dia": "qua",
+            "inicio": "15:20",
+            "fim": "17:00"
+          }
+        ],
+        "situacao": "coincidente"
+      },
+      "docentes": {
+        "nomes": [
+          "Marco Antonio Moreira de Carvalho"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC465",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "SEG 21:00-22:40(T) / QUA 19:00-20:40(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "19:00",
+          "fim": "20:40",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Gladston Juliano Prates Moreira"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC466",
+      "turma": "11",
+      "departamento": "DECOM",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "situacao": "confirmada_zeppelin",
+      "encontros": [
+        {
+          "dia": "qua",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "sex",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "horario_original": "QUA 10:10-12:00(T) / SEX 10:10-12:00(T)",
+      "conferencia_decom": {
+        "fonte": "https://decom.ufop.br/decom/decom.wsgi/ensino/disciplina/bcc466/2026-2",
+        "encontros": [
+          {
+            "dia": "qua",
+            "inicio": "10:10",
+            "fim": "11:50"
+          },
+          {
+            "dia": "sex",
+            "inicio": "10:10",
+            "fim": "11:50"
+          }
+        ],
+        "situacao": "divergencia_pendente_de_esclarecimento"
+      },
+      "docentes": {
+        "nomes": [
+          "Pablo Luiz Araújo Munhoz",
+          "Puca Huachi Vaz Penna"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC481",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "SEG 10:10-12:00(T) / QUA 10:10-12:00(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Aline Norberta de Brito"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC483",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "TER 17:10-18:50(T) / QUI 17:10-18:50(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "17:10",
+          "fim": "18:50",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "17:10",
+          "fim": "18:50",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Euler Horta Marinho"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC501",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "SEG 13:30-15:10(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Rodrigo César Pedrosa Silva"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC502",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "SEG 15:20-17:00(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Rodrigo César Pedrosa Silva"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "BCC503",
+      "turma": "11",
+      "departamento": "DECOM",
+      "horario_original": "TER 15:20-17:00(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Pablo Luiz Araújo Munhoz"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "CAT141",
+      "turma": "11",
+      "departamento": "DECAT",
+      "horario_original": "SEG 13:30-15:10(T) / QUA 15:20-17:00(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Paulo Marcos de Barros Monteiro"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "DIR260",
+      "turma": "11",
+      "departamento": "DEDIR",
+      "horario_original": "QUA 08:20-10:10(T)",
+      "encontros": [
+        {
+          "dia": "qua",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Kelly Christine Oliveira Mota de Andrade"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "EAD700",
+      "turma": "11",
+      "departamento": "DEETE",
+      "horario_original": "SEG 19:00-20:40(T) / SEG 21:00-22:40(P)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "19:00",
+          "fim": "20:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "seg",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Melliandro Mendes Galinari"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "EAD700",
+      "turma": "21",
+      "departamento": "DEETE",
+      "horario_original": "QUA 15:20-17:00(T) / SEX 13:30-15:10(P)",
+      "encontros": [
+        {
+          "dia": "qua",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "sex",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Melliandro Mendes Galinari"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "EST202",
+      "turma": "71",
+      "departamento": "DEEST",
+      "horario_original": "SEG 10:10-12:00(T) / QUA 10:10-12:00(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Sara Silverio"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "EST202",
+      "turma": "72",
+      "departamento": "DEEST",
+      "horario_original": "QUA 17:10-18:50(T) / SEX 15:20-17:00(T)",
+      "encontros": [
+        {
+          "dia": "qua",
+          "inicio": "17:10",
+          "fim": "18:50",
+          "tipo": "T"
+        },
+        {
+          "dia": "sex",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Walmir dos Reis Miranda Filho"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "EST202",
+      "turma": "73",
+      "departamento": "DEEST",
+      "horario_original": "TER 13:30-15:10(T) / QUI 13:30-15:10(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Ricardo Tavares"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "EST202",
+      "turma": "74",
+      "departamento": "DEEST",
+      "horario_original": "TER 17:10-18:50(T) / QUI 17:10-18:50(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "17:10",
+          "fim": "18:50",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "17:10",
+          "fim": "18:50",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Marcelo Carlos Ribeiro"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "EST202",
+      "turma": "75",
+      "departamento": "DEEST",
+      "horario_original": "SEG 13:30-15:10(T) / QUA 13:30-15:10(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Sara Silverio"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "EST202",
+      "turma": "76",
+      "departamento": "DEEST",
+      "horario_original": "TER 19:00-20:40(T) / QUI 21:00-22:40(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "19:00",
+          "fim": "20:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Marcelo Carlos Ribeiro"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "EST202",
+      "turma": "77",
+      "departamento": "DEEST",
+      "horario_original": "TER 19:00-20:40(T) / QUI 21:00-22:40(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "19:00",
+          "fim": "20:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Diana Campos de Oliveira"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "EST202",
+      "turma": "78",
+      "departamento": "DEEST",
+      "horario_original": "TER 13:30-15:10(T) / QUI 13:30-15:10(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Graziela Dutra Rocha Gouvea"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "LET966",
+      "turma": "1",
+      "departamento": "DELET",
+      "horario_original": "SEG 21:00-22:40(T) / TER 19:00-20:40(P)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "ter",
+          "inicio": "19:00",
+          "fim": "20:40",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Gabriel Franca do Couto"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "LET966",
+      "turma": "2",
+      "departamento": "DELET",
+      "horario_original": "QUI 13:30-15:10(T) / QUI 15:20-17:00(P)",
+      "encontros": [
+        {
+          "dia": "qui",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Isis Tatiane Lima Alves"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "LET966",
+      "turma": "3",
+      "departamento": "DELET",
+      "horario_original": "QUA 19:00-20:40(T) / QUI 21:00-22:40(P)",
+      "encontros": [
+        {
+          "dia": "qua",
+          "inicio": "19:00",
+          "fim": "20:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Eli Ribeiro dos Santos"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "LET966",
+      "turma": "4",
+      "departamento": "DELET",
+      "horario_original": "TER 08:20-10:10(T) / TER 10:10-12:00(P)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Andreia Chagas Rocha Toffolo"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "LET966",
+      "turma": "5",
+      "departamento": "DELET",
+      "horario_original": "TER 08:20-10:10(T) / TER 10:10-12:00(P)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Isis Tatiane Lima Alves"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "LET966",
+      "turma": "6",
+      "departamento": "DELET",
+      "horario_original": "QUA 19:00-20:40(T) / QUA 21:00-22:40(P)",
+      "encontros": [
+        {
+          "dia": "qua",
+          "inicio": "19:00",
+          "fim": "20:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Isis Tatiane Lima Alves"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "LET966",
+      "turma": "7",
+      "departamento": "DELET",
+      "horario_original": "QUA 21:00-22:40(T) / QUI 19:00-20:40(P)",
+      "encontros": [
+        {
+          "dia": "qua",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "19:00",
+          "fim": "20:40",
+          "tipo": "P"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Eli Ribeiro dos Santos"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM112",
+      "turma": "1",
+      "departamento": "DEMAT",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "situacao": "confirmada_zeppelin",
+      "horario_original": "SEG 15:20-17:00(T) / QUA 15:20-17:00(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        }
+      ],
+      "docentes": {
+        "nomes": [
+          "Edney Augusto Jesus de Oliveira"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM112",
+      "turma": "2",
+      "departamento": "DEMAT",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "situacao": "confirmada_zeppelin",
+      "horario_original": "TER 10:10-12:00(T) / QUI 10:10-12:00(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "docentes": {
+        "nomes": [
+          "Vinicius Soares dos Reis"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM112",
+      "turma": "3",
+      "departamento": "DEMAT",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "situacao": "confirmada_zeppelin",
+      "horario_original": "TER 13:30-15:10(T) / QUI 13:30-15:10(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        }
+      ],
+      "docentes": {
+        "nomes": [
+          "Vinicius Vivaldino Pires de Almeida"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM112",
+      "turma": "4",
+      "departamento": "DEMAT",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "situacao": "confirmada_zeppelin",
+      "horario_original": "TER 21:00-22:40(T) / QUI 19:00-20:40(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "19:00",
+          "fim": "20:40",
+          "tipo": "T"
+        }
+      ],
+      "docentes": {
+        "nomes": [
+          "Jeferson Camilo Silva"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM122",
+      "turma": "90",
+      "departamento": "DEMAT",
+      "horario_original": "SEG 13:30-15:10(T) / QUA 13:30-15:10(T) / SEX 13:30-15:10(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "sex",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Leandro Correa Paes Leme"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM122",
+      "turma": "91",
+      "departamento": "DEMAT",
+      "horario_original": "SEG 08:20-10:10(T) / QUA 08:20-10:10(T) / SEX 08:20-10:10(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "sex",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Monique Rafaella Anunciacao de Oliveira"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM122",
+      "turma": "92",
+      "departamento": "DEMAT",
+      "horario_original": "SEG 15:20-17:00(T) / QUA 15:20-17:00(T) / SEX 15:20-17:00(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "sex",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Bruno Mendes Rodrigues"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM122",
+      "turma": "94",
+      "departamento": "DEMAT",
+      "horario_original": "SEG 08:20-10:10(T) / QUA 08:20-10:10(T) / SEX 10:10-12:00(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "sex",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Juliano Soares Dias"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM122",
+      "turma": "95",
+      "departamento": "DEMAT",
+      "horario_original": "SEG 10:10-12:00(T) / QUA 10:10-12:00(T) / SEX 10:10-12:00(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "sex",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Monique Rafaella Anunciacao de Oliveira"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM122",
+      "turma": "96",
+      "departamento": "DEMAT",
+      "horario_original": "SEG 10:10-12:00(T) / QUA 10:10-12:00(T) / SEX 10:10-12:00(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "sex",
+          "inicio": "10:10",
+          "fim": "12:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Flavio Almeida Lemos"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM122",
+      "turma": "97",
+      "departamento": "DEMAT",
+      "horario_original": "SEG 15:20-17:00(T) / QUA 15:20-17:00(T) / SEX 15:20-17:00(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "sex",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Flavio Almeida Lemos"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM122",
+      "turma": "98",
+      "departamento": "DEMAT",
+      "horario_original": "SEG 19:00-20:40(T) / QUA 21:00-22:40(T) / SEX 19:00-20:40(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "19:00",
+          "fim": "20:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "sex",
+          "inicio": "19:00",
+          "fim": "20:40",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Erica Resende Malaspina"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM122",
+      "turma": "99",
+      "departamento": "DEMAT",
+      "horario_original": "SEG 21:00-22:40(T) / QUA 19:00-20:40(T) / SEX 21:00-22:40(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "19:00",
+          "fim": "20:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "sex",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Dilhermando Ferreira Campos"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM123",
+      "turma": "1",
+      "departamento": "DEMAT",
+      "horario_original": "TER 17:10-18:50(T) / QUI 17:10-18:50(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "17:10",
+          "fim": "18:50",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "17:10",
+          "fim": "18:50",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Rafael da Costa Pereira"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM123",
+      "turma": "2",
+      "departamento": "DEMAT",
+      "horario_original": "TER 13:30-15:10(T) / QUI 13:30-15:10(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "13:30",
+          "fim": "15:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Jeferson Camilo Silva"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM123",
+      "turma": "3",
+      "departamento": "DEMAT",
+      "horario_original": "TER 15:20-17:00(T) / QUI 15:20-17:00(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "15:20",
+          "fim": "17:00",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Wanderson Costa e Silva"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM123",
+      "turma": "4",
+      "departamento": "DEMAT",
+      "horario_original": "TER 08:20-10:10(T) / QUI 08:20-10:10(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Antonio Marcos da Silva"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM123",
+      "turma": "5",
+      "departamento": "DEMAT",
+      "horario_original": "TER 19:00-20:40(T) / QUI 21:00-22:40(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "19:00",
+          "fim": "20:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Thiago Fontes Santos"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM123",
+      "turma": "6",
+      "departamento": "DEMAT",
+      "horario_original": "TER 08:20-10:10(T) / QUI 08:20-10:10(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Luiz Gustavo de Oliveira Carneiro"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM123",
+      "turma": "7",
+      "departamento": "DEMAT",
+      "horario_original": "TER 21:00-22:40(T) / QUI 19:00-20:40(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "19:00",
+          "fim": "20:40",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Rogerio Gomes Alves"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM131",
+      "turma": "1",
+      "departamento": "DEMAT",
+      "horario_original": "SEG 08:20-10:10(T) / QUA 08:20-10:10(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "08:20",
+          "fim": "10:10",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Josue Geraldo Damasceno"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM131",
+      "turma": "2",
+      "departamento": "DEMAT",
+      "horario_original": "TER 19:00-20:40(T) / QUI 21:00-22:40(T)",
+      "encontros": [
+        {
+          "dia": "ter",
+          "inicio": "19:00",
+          "fim": "20:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "qui",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Vinicius Vivaldino Pires de Almeida"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    },
+    {
+      "codigo": "MTM131",
+      "turma": "3",
+      "departamento": "DEMAT",
+      "horario_original": "SEG 21:00-22:40(T) / QUA 21:00-22:40(T)",
+      "encontros": [
+        {
+          "dia": "seg",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "T"
+        },
+        {
+          "dia": "qua",
+          "inicio": "21:00",
+          "fim": "22:40",
+          "tipo": "T"
+        }
+      ],
+      "situacao": "confirmada_zeppelin",
+      "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
+      "consulta": "2026-11-28",
+      "docentes": {
+        "nomes": [
+          "Rodrigo Geraldo do Couto"
+        ],
+        "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
+      }
+    }
+  ],
+  "versao": "2026-2-2026-11-28-horas",
+  "consulta_externa": [
+    {
+      "codigo": "BCC321",
+      "nome": "Banco de dados I",
+      "referencia": "BCC139",
+      "tipo": "Obrigatória",
+      "periodo": 4,
+      "regra": {
+        "todos": []
+      }
+    },
+    {
+      "codigo": "BCC322",
+      "nome": "Engenharia de software I",
+      "referencia": "BCC112",
+      "tipo": "Obrigatória",
+      "periodo": 4,
+      "regra": {
+        "todos": []
+      }
+    },
+    {
+      "codigo": "BCC323",
+      "nome": "Engenharia de software II",
+      "referencia": "BCC114",
+      "tipo": "Obrigatória",
+      "periodo": 5,
+      "regra": {
+        "todos": []
+      }
+    },
+    {
+      "codigo": "BCC325",
+      "nome": "Inteligência artificial",
+      "referencia": "BCC116",
+      "tipo": "Obrigatória",
+      "periodo": 6,
+      "regra": {
+        "todos": []
+      }
+    },
+    {
+      "codigo": "BCC342",
+      "nome": "Introdução à otimização",
+      "referencia": "BCC107",
+      "tipo": "Obrigatória",
+      "periodo": 5,
+      "regra": {
+        "todos": []
+      }
+    },
+    {
+      "codigo": "BCC362",
+      "nome": "Sistemas distribuídos",
+      "referencia": "BCC115",
+      "tipo": "Obrigatória",
+      "periodo": 6,
+      "regra": {
+        "todos": []
+      }
+    },
+    {
+      "codigo": "BCC392",
+      "nome": "Monografia I",
+      "referencia": "BCC117",
+      "tipo": "Obrigatória",
+      "periodo": 7,
+      "regra": {
+        "todos": []
+      }
+    },
+    {
+      "codigo": "BCC393",
+      "nome": "Monografia II",
+      "referencia": "BCC120",
+      "tipo": "Obrigatória",
+      "periodo": 8,
+      "regra": {
+        "todos": []
+      }
+    },
+    {
+      "codigo": "BCC406",
+      "nome": "Redes neurais e aprendizagem em profundidade",
+      "referencia": "BCC129",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "regra": {
+        "todos": []
+      }
+    },
+    {
+      "codigo": "BCC441",
+      "nome": "Banco de Dados II",
+      "referencia": "BCC121",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "regra": {
+        "todos": []
+      }
+    },
+    {
+      "codigo": "BCC481",
+      "nome": "Programacao web",
+      "referencia": "BCC123",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "regra": {
+        "todos": []
+      }
+    },
+    {
+      "codigo": "BCC503",
+      "nome": "Informática e sociedade",
+      "referencia": "BCC119",
+      "tipo": "Obrigatória",
+      "periodo": 7,
+      "regra": {
+        "todos": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,1737 @@
+{
+  "curriculo": 5,
+  "edicao_matriz": "2026/1",
+  "cargaTotal": 3300,
+  "disciplinas": [
+    {
+      "codigo": "BCC109",
+      "nome": "Eletrônica para computação",
+      "tipo": "Obrigatória",
+      "periodo": 1,
+      "pagina": 1,
+      "prerequisito_na_fonte": null,
+      "regra": {
+        "todos": []
+      },
+      "chs": 90
+    },
+    {
+      "codigo": "BCC201",
+      "nome": "Introdução à Programação",
+      "tipo": "Obrigatória",
+      "periodo": 1,
+      "pagina": 1,
+      "prerequisito_na_fonte": null,
+      "regra": {
+        "todos": []
+      },
+      "chs": 90
+    },
+    {
+      "codigo": "BCC501",
+      "nome": "Introdução à ciência da computação",
+      "tipo": "Obrigatória",
+      "periodo": 1,
+      "pagina": 1,
+      "prerequisito_na_fonte": null,
+      "regra": {
+        "todos": []
+      },
+      "chs": 30
+    },
+    {
+      "codigo": "MTM122",
+      "nome": "Cálculo diferencial e integral I",
+      "tipo": "Obrigatória",
+      "periodo": 1,
+      "pagina": 1,
+      "prerequisito_na_fonte": null,
+      "regra": {
+        "todos": []
+      },
+      "chs": 90
+    },
+    {
+      "codigo": "MTM131",
+      "nome": "Geometria Analítica e Cálculo Vetorial",
+      "tipo": "Obrigatória",
+      "periodo": 1,
+      "pagina": 1,
+      "prerequisito_na_fonte": null,
+      "regra": {
+        "todos": []
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC101",
+      "nome": "Matemática discreta I",
+      "tipo": "Obrigatória",
+      "periodo": 2,
+      "pagina": 1,
+      "prerequisito_na_fonte": null,
+      "regra": {
+        "todos": []
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC136",
+      "nome": "Organização de computadores",
+      "tipo": "Obrigatória",
+      "periodo": 2,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC201",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC201"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC137",
+      "nome": "Estrutura de Dados I",
+      "tipo": "Obrigatória",
+      "periodo": 2,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC201",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC201"
+          }
+        ]
+      },
+      "chs": 90
+    },
+    {
+      "codigo": "BCC324",
+      "nome": "Interação humano-computador",
+      "tipo": "Obrigatória",
+      "periodo": 2,
+      "pagina": 1,
+      "prerequisito_na_fonte": null,
+      "regra": {
+        "todos": []
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "EAD700",
+      "nome": "Prática de leitura e produção de textos",
+      "tipo": "Obrigatória",
+      "periodo": 2,
+      "pagina": 1,
+      "prerequisito_na_fonte": null,
+      "regra": {
+        "todos": []
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "MTM123",
+      "nome": "Cálculo diferencial e integral II",
+      "tipo": "Obrigatória",
+      "periodo": 2,
+      "pagina": 1,
+      "prerequisito_na_fonte": "MTM122",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "MTM122"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC102",
+      "nome": "Matemática discreta II",
+      "tipo": "Obrigatória",
+      "periodo": 3,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC101",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC101"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC111",
+      "nome": "Programação funcional",
+      "tipo": "Obrigatória",
+      "periodo": 3,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC201",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC201"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC138",
+      "nome": "Programação Orientada a Objetos",
+      "tipo": "Obrigatória",
+      "periodo": 3,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC137",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC137"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC203",
+      "nome": "Estrutura de Dados II",
+      "tipo": "Obrigatória",
+      "periodo": 3,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC137",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC137"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC263",
+      "nome": "Arquitetura de computadores",
+      "tipo": "Obrigatória",
+      "periodo": 3,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC136",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC136"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "MTM112",
+      "nome": "Introdução à Álgebra Linear",
+      "tipo": "Obrigatória",
+      "periodo": 3,
+      "pagina": 1,
+      "prerequisito_na_fonte": "MTM131",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "MTM131"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC105",
+      "nome": "Cálculo numérico",
+      "tipo": "Obrigatória",
+      "periodo": 4,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC201 MTM112 MTM122",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC201"
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "MTM112"
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "MTM122"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC112",
+      "nome": "Engenharia de software I",
+      "tipo": "Obrigatória",
+      "periodo": 4,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC138",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC138"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC139",
+      "nome": "Banco de dados I",
+      "tipo": "Obrigatória",
+      "periodo": 4,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC203",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC203"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC204",
+      "nome": "Teoria dos grafos",
+      "tipo": "Obrigatória",
+      "periodo": 4,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC203",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC203"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC264",
+      "nome": "Sistemas operacionais",
+      "tipo": "Obrigatória",
+      "periodo": 4,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC137 BCC263",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC137"
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC263"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "EST202",
+      "nome": "Estatística e probabilidade",
+      "tipo": "Obrigatória",
+      "periodo": 4,
+      "pagina": 1,
+      "prerequisito_na_fonte": "MTM122",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "MTM122"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC107",
+      "nome": "Introdução à otimização",
+      "tipo": "Obrigatória",
+      "periodo": 5,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC105",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC105"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC113",
+      "nome": "Introdução ao aprendizado de máquina",
+      "tipo": "Obrigatória",
+      "periodo": 5,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC137 EST202 MTM123",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC137"
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "EST202"
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "MTM123"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC114",
+      "nome": "Engenharia de software II",
+      "tipo": "Obrigatória",
+      "periodo": 5,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC112",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC112"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC241",
+      "nome": "Projeto e análise de algoritmos",
+      "tipo": "Obrigatória",
+      "periodo": 5,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC204",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC204"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC244",
+      "nome": "Teoria da computação",
+      "tipo": "Obrigatória",
+      "periodo": 5,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC102 BCC204",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC102"
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC204"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC361",
+      "nome": "Redes de computadores",
+      "tipo": "Obrigatória",
+      "periodo": 5,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC136",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC136"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC115",
+      "nome": "Sistemas distribuídos",
+      "tipo": "Obrigatória",
+      "periodo": 6,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC264 BCC361",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC264"
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC361"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC116",
+      "nome": "Inteligência artificial",
+      "tipo": "Obrigatória",
+      "periodo": 6,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC101 BCC136",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC101"
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC136"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC141",
+      "nome": "Processamento digital de imagens",
+      "tipo": "Obrigatória",
+      "periodo": 6,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC137",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC137"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC328",
+      "nome": "Construção de compiladores I",
+      "tipo": "Obrigatória",
+      "periodo": 6,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC111 BCC244",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC111"
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC244"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC502",
+      "nome": "Metodologia científica em ciência da computação",
+      "tipo": "Obrigatória",
+      "periodo": 6,
+      "pagina": 1,
+      "prerequisito_na_fonte": "720 horas\nEAD700",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "EAD700"
+          }
+        ]
+      },
+      "chs": 30
+    },
+    {
+      "codigo": "BCC117",
+      "nome": "Monografia I",
+      "tipo": "Obrigatória",
+      "periodo": 7,
+      "pagina": 1,
+      "prerequisito_na_fonte": "1500 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 1500
+          }
+        ]
+      },
+      "chs": 90
+    },
+    {
+      "codigo": "BCC118",
+      "nome": "Eventos para ciência da computação",
+      "tipo": "Obrigatória",
+      "periodo": 7,
+      "pagina": 1,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 120
+    },
+    {
+      "codigo": "BCC119",
+      "nome": "Informática e sociedade",
+      "tipo": "Obrigatória",
+      "periodo": 7,
+      "pagina": 1,
+      "prerequisito_na_fonte": "1500 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 1500
+          }
+        ]
+      },
+      "chs": 90
+    },
+    {
+      "codigo": "BCC327",
+      "nome": "Computação gráfica",
+      "tipo": "Obrigatória",
+      "periodo": 7,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC137 MTM112",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC137"
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "MTM112"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC120",
+      "nome": "Monografia II",
+      "tipo": "Obrigatória",
+      "periodo": 8,
+      "pagina": 1,
+      "prerequisito_na_fonte": "BCC117",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC117"
+          }
+        ]
+      },
+      "chs": 90
+    },
+    {
+      "codigo": "DIR260",
+      "nome": "Direito da informática",
+      "tipo": "Obrigatória",
+      "periodo": 8,
+      "pagina": 1,
+      "prerequisito_na_fonte": "1500 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 1500
+          }
+        ]
+      },
+      "chs": 30
+    },
+    {
+      "codigo": "FIL823",
+      "nome": "Introdução à história da filosofia",
+      "tipo": "Obrigatória",
+      "periodo": 8,
+      "pagina": 1,
+      "prerequisito_na_fonte": "1500 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 1500
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC121",
+      "nome": "Banco de Dados II",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 1,
+      "prerequisito_na_fonte": "720 horas\nBCC139",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC139"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC122",
+      "nome": "Mineracao de dados",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas\nBCC139",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC139"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC123",
+      "nome": "Programacao web",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas\nBCC112 BCC139",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC112"
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC139"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC124",
+      "nome": "Redes complexas",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas\nBCC204",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC204"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC125",
+      "nome": "Engenharia de dados",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas\nBCC115",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC115"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC126",
+      "nome": "Processamento de linguagem natural",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "BCC113",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC113"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC127",
+      "nome": "Visualizacao de dados",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC128",
+      "nome": "Inteligencia artificial explicavel",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "BCC113",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC113"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC129",
+      "nome": "Redes neurais e aprendizagem em profundidade",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "BCC113",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC113"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC130",
+      "nome": "Aprendizado nao-supervisionado e semi- supervisionado",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "BCC113",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC113"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC131",
+      "nome": "Aprendizado por reforco",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "BCC113",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC113"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC132",
+      "nome": "Divulgacao cientifica",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 120
+    },
+    {
+      "codigo": "BCC133",
+      "nome": "Projeto de extensao",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 120
+    },
+    {
+      "codigo": "BCC134",
+      "nome": "Metodos numericos para equacoes diferenciais",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas\nBCC105",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC105"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC135",
+      "nome": "Logica aplicada a computacao",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC140",
+      "nome": "Introducao a analise de dados",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas\nEST202",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "EST202"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC142",
+      "nome": "Projetodesoftwaredetemporeal",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC143",
+      "nome": "Informatica e sociedade II",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "BCC119",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC119"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC144",
+      "nome": "Tecnologias de informacao e comunicacao para o ensino basico i",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 90
+    },
+    {
+      "codigo": "BCC145",
+      "nome": "Tecnologias de informacao e comunicacao para o ensino basico II",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "BCC144",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC144"
+          }
+        ]
+      },
+      "chs": 90
+    },
+    {
+      "codigo": "BCC402",
+      "nome": "Algoritmos e programacao avancada",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas\nBCC203",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC203"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC403",
+      "nome": "Interface de usuario avancada para wearable computing",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas\nBCC138 BCC324 BCC327",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC138"
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC324"
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC327"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC407",
+      "nome": "Projeto e analise de experimentos computacionais",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC408",
+      "nome": "Projeto de circuitos logicos integrados usando hdl (hardware description language)",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC409",
+      "nome": "Sistemas de recomendacao",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas\nBCC203",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC203"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC421",
+      "nome": "Computacao movel",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas\nBCC115",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC115"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC422",
+      "nome": "Computacao nas nuvens",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas\nBCC115",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC115"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC423",
+      "nome": "Criptografia e seguranca de sistemas",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas\nBCC101 BCC136 BCC264",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC101"
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC136"
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC264"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC425",
+      "nome": "Sistemas embutidos",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas\nBCC263",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC263"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC442",
+      "nome": "Construção de Compiladores II",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas\nBCC328",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC328"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC443",
+      "nome": "Geoprocessamento e sistemas de informacao geografica",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC445",
+      "nome": "Modelagem e simulacao de sistemas terrestres",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC446",
+      "nome": "Programacao em logica",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 2,
+      "prerequisito_na_fonte": "720 horas\nBCC101",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC101"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC447",
+      "nome": "Programacao paralela",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas\nBCC115",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC115"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC448",
+      "nome": "Reconhecimento de padroes",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC449",
+      "nome": "Recuperacao de informacao na web",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC450",
+      "nome": "Gerencia de dados na web",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas\nBCC139",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC139"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC461",
+      "nome": "Computacao evolutiva",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas\nBCC201",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC201"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC463",
+      "nome": "Otimização em Redes",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas\nBCC137",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC137"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC464",
+      "nome": "Otimizacao linear e inteira",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas\nBCC137",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC137"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC465",
+      "nome": "Tecnicas de otimizacao multiobjetivo",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas\nBCC203",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC203"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC466",
+      "nome": "Técnicas Metaheurísticas para Otimização Combinatória",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas\nBCC137",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC137"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC482",
+      "nome": "Gerencia de projetos de software",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC483",
+      "nome": "Qualidade de software",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC485",
+      "nome": "Design de interacao",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas\nBCC324",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC324"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC486",
+      "nome": "Avaliacao de sistemas interativos",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas\nBCC324",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC324"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC488",
+      "nome": "Programacao funcional avancada",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas\nBCC111",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC111"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "BCC601",
+      "nome": "Educacao a distancia",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "CAT141",
+      "nome": "Teoria de controle i",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas\nBCC109",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          },
+          {
+            "tipo": "disciplina_concluida",
+            "codigo": "BCC109"
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "FIS827",
+      "nome": "Introducao a informacao quantica",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "LET966",
+      "nome": "Introducao a libras",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "PRO035",
+      "nome": "Acoes empreendedoras",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "1500 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 1500
+          }
+        ]
+      },
+      "chs": 60
+    },
+    {
+      "codigo": "PRO315",
+      "nome": "Logistica",
+      "tipo": "Eletiva",
+      "periodo": null,
+      "pagina": 3,
+      "prerequisito_na_fonte": "720 horas",
+      "regra": {
+        "todos": [
+          {
+            "tipo": "horas_integralizadas",
+            "minimo": 720
+          }
+        ]
+      },
+      "chs": 60
+    }
+  ]
+}

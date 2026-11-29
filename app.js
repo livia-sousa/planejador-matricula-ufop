@@ -1,4 +1,4 @@
-import { carregarBase } from './base.mjs';
+import { carregarBase, prepararBase } from './base.mjs';
 import { avaliar, dias, faixa } from './regras.mjs';
 
 const $ = id => document.getElementById(id);
@@ -15,8 +15,39 @@ function botao(texto, acao) {
   return e;
 }
 
-function iniciar({ curriculo, oferta, cenarios, historico }) {
-  const disciplinas = curriculo.disciplinas;
+const normalizar = texto => texto.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+
+function baixarGrade(semestre, curriculo) {
+  const documento = document.implementation.createHTMLDocument('Grade de horários · UFOP');
+  documento.documentElement.lang = 'pt-BR';
+  const estilo = documento.createElement('style');
+  estilo.textContent = [...document.styleSheets]
+    .flatMap(folha => [...folha.cssRules].map(regra => regra.cssText)).join('\n');
+  documento.head.append(estilo);
+  const meta = documento.createElement('meta');
+  meta.setAttribute('charset', 'utf-8');
+  documento.head.prepend(meta);
+  const viewport = documento.createElement('meta');
+  viewport.name = 'viewport';
+  viewport.content = 'width=device-width, initial-scale=1';
+  documento.head.append(viewport);
+  const main = documento.createElement('main');
+  main.append(criar('h1', 'Grade de horários'), criar('p', $('fonte').textContent),
+    criar('p', $('resumo').textContent), $('semana').cloneNode(true));
+  documento.body.append(main);
+  const url = URL.createObjectURL(new Blob(['<!doctype html>', documento.documentElement.outerHTML],
+    { type: 'text/html;charset=utf-8' }));
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = 'grade-ufop-' + semestre.replace('/', '-') + '-curriculo-' + curriculo + '.html';
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function iniciar({ curriculo, oferta, cenarios }) {
+  const disciplinas = [...curriculo.disciplinas, ...(oferta.consulta_externa ?? [])];
   const porCodigo = new Map(disciplinas.map(d => [d.codigo, d]));
   const turmasPorCodigo = new Map(disciplinas.map(d => [d.codigo, []]));
   oferta.turmas.forEach(t => turmasPorCodigo.get(t.codigo).push(t));
@@ -25,67 +56,141 @@ function iniciar({ curriculo, oferta, cenarios, historico }) {
   let escolhidas = [];
   const caixas = new Map();
   const demonstracao = new URLSearchParams(location.search).get('modo') === 'demonstracao';
-  $('demonstracao').hidden = !demonstracao;
-  const chave = 'ufop-curriculo-5-historico';
-  const obrigatorias = historico.disciplinas;
-  const eletivas = disciplinas.filter(d => d.tipo === 'Eletiva');
+  $('demonstracao').hidden = !demonstracao || !cenarios.length;
+  const chave = 'ufop-curriculo-' + curriculo.curriculo + '-historico';
+  const obrigatorias = curriculo.disciplinas.filter(d => d.tipo === 'Obrigatória');
+  const eletivas = curriculo.disciplinas.filter(d => d.tipo === 'Eletiva');
   const grupos = new Map();
-  const contadores = [];
+  const porcentagem = new Intl.NumberFormat('pt-BR', { style: 'percent', maximumFractionDigits: 1 });
   const diaUtil = Object.keys(dias).slice(0, 5);
-  $('fonte').textContent = `Oferta ${oferta.semestre} · Currículo ${curriculo.curriculo}`;
+  $('fonte').textContent = `Período ${oferta.semestre} · Currículo ${curriculo.curriculo}`;
   $('fonte').title = 'Versão da oferta: ' + oferta.versao;
-  $('cobertura').textContent = `Oferta de ${oferta.semestre}: ${oferta.turmas.length} turmas de ${new Set(oferta.turmas.map(t => t.codigo)).size} disciplinas incluídas no planejador.`;
-  Object.entries(dias).forEach(([id, nome]) => $('dia').add(new Option(nome, id)));
+  $('concluidas').replaceChildren();
+  $('cenario').length = 1;
+  $('cenario').value = '';
+  $('dia').length = 1;
+  $('dia').value = 'todos';
+  $('horas').value = '0';
+  $('somenteHorarios').checked = false;
+  $('busca').value = '';
+  $('filtro').value = '';
+  $('filtroFacultativas').hidden = !disciplinas.some(d => d.comunicado);
+  $('mensagem').textContent = '';
+  $('compromisso').reset();
+  $('diaCompromisso').length = 1;
+  $('mensagemCompromisso').textContent = '';
+  Object.entries(dias).forEach(([id, nome]) => {
+    $('dia').add(new Option(nome, id));
+    $('diaCompromisso').add(new Option(nome, id));
+  });
+  $('baixarGrade').onclick = () => baixarGrade(oferta.semestre, curriculo.curriculo);
   cenarios.forEach((c, i) => $('cenario').add(new Option(c.caso, i)));
   for (const d of [...obrigatorias, ...eletivas]) {
-    const titulo = d.periodo ? d.periodo + 'º período' : 'Eletivas do recorte';
+    const titulo = d.periodo ? d.periodo + 'º período' : 'Eletivas';
     if (!grupos.has(titulo)) {
       const grupo = criar('details');
       grupo.open = d.periodo === 1;
       const resumo = criar('summary', titulo);
-      const contador = criar('small');
+      const contador = criar('small', '', 'progresso-periodo');
       resumo.append(contador);
       grupo.append(resumo);
       $('concluidas').append(grupo);
-      grupos.set(titulo, grupo);
-      contadores.push({ grupo, contador });
+      const codigos = [];
+      const alternar = d.periodo ? botao('', () => {
+        const marcar = !codigos.every(codigo => concluidas.has(codigo));
+        codigos.forEach(codigo => definirConclusao(codigo, marcar));
+        atualizar();
+      }) : null;
+      if (alternar) {
+        alternar.className = 'marcar-periodo';
+        grupo.append(alternar);
+      }
+      grupos.set(titulo, { grupo, contador, codigos, alternar, titulo });
     }
     const rotulo = criar('label');
+    rotulo.dataset.disciplina = normalizar(d.codigo + ' ' + d.nome);
     const caixa = document.createElement('input');
     caixa.type = 'checkbox';
     caixa.value = d.codigo;
     caixa.onchange = () => {
-      if (caixa.checked) concluidas.add(d.codigo);
-      else concluidas.delete(d.codigo);
+      definirConclusao(d.codigo, caixa.checked);
       atualizar();
     };
     caixas.set(d.codigo, caixa);
-    rotulo.append(caixa, ` ${d.codigo} · ${d.nome}`);
-    grupos.get(titulo).append(rotulo);
+    rotulo.append(caixa, ` ${d.codigo} · ${d.nome} (${porCodigo.get(d.codigo).chs} h)`);
+    const grupo = grupos.get(titulo);
+    grupo.codigos.push(d.codigo);
+    grupo.grupo.append(rotulo);
+  }
+
+  const grupoEletivas = grupos.get('Eletivas')?.grupo;
+  if (grupoEletivas) {
+    const busca = criar('input');
+    busca.type = 'search';
+    busca.placeholder = 'Buscar eletivas';
+    busca.setAttribute('aria-label', 'Buscar eletivas no histórico');
+    grupoEletivas.insertBefore(busca, grupoEletivas.children[1]);
+    busca.oninput = () => {
+      const termo = normalizar(busca.value.trim());
+      for (const rotulo of grupoEletivas.querySelectorAll('label')) {
+        rotulo.hidden = !rotulo.dataset.disciplina.includes(termo);
+      }
+    };
+  }
+
+  function definirConclusao(codigo, marcada) {
+    caixas.get(codigo).checked = marcada;
+    if (marcada) concluidas.add(codigo);
+    else concluidas.delete(codigo);
+  }
+
+  function somarHoras(codigos) {
+    return [...codigos].reduce((total, codigo) => total + porCodigo.get(codigo).chs, 0);
   }
 
   function atualizar() {
-    for (const { grupo, contador } of contadores) {
-      const total = grupo.querySelectorAll('input').length;
-      const feitas = grupo.querySelectorAll('input:checked').length;
-      contador.textContent = feitas + '/' + total;
-      contador.setAttribute('aria-label', feitas + ' de ' + total + ' concluídas');
+    for (const { contador, codigos, alternar, titulo } of grupos.values()) {
+      const feitas = codigos.filter(codigo => concluidas.has(codigo));
+      if (alternar) {
+        const total = somarHoras(codigos);
+        const feitasHoras = somarHoras(feitas);
+        contador.textContent = porcentagem.format(feitasHoras / total) + ' · ' + feitasHoras + '/' + total + ' h';
+        alternar.textContent = feitas.length === codigos.length ? 'Desmarcar todo o período' : 'Marcar todo o período';
+        alternar.setAttribute('aria-label', alternar.textContent + ' · ' + titulo);
+      } else {
+        contador.textContent = feitas.length + '/' + codigos.length + ' concluídas';
+      }
     }
-    const perfil = { concluidas, horas: Number($('horas').value), bloqueios, escolhidas };
+    const horasDisciplinas = somarHoras(concluidas);
+    const perfil = { concluidas, horas: horasDisciplinas + Math.max(0, Number($('horas').value) || 0), somenteHorarios: $('somenteHorarios').checked, bloqueios, escolhidas, porCodigo };
+    $('percentualCurso').textContent = porcentagem.format(perfil.horas / curriculo.cargaTotal);
+    $('progressoCurso').max = curriculo.cargaTotal;
+    $('progressoCurso').value = Math.min(perfil.horas, curriculo.cargaTotal);
+    $('totalHoras').textContent = perfil.horas + ' de ' + curriculo.cargaTotal + ' h integralizadas';
     const mantidas = escolhidas.filter(t => avaliar(porCodigo.get(t.codigo), t, perfil).status === 'compativel');
     if (mantidas.length < escolhidas.length) $('mensagem').textContent = 'A grade foi ajustada. Veja os motivos nas turmas removidas.';
     escolhidas = mantidas;
     perfil.escolhidas = escolhidas;
     if (!demonstracao) {
       try {
-        localStorage.setItem(chave, JSON.stringify({ concluidas: [...concluidas], horas: perfil.horas,
-          oferta: oferta.versao, bloqueios, grade: escolhidas.map(({ codigo, turma }) => ({ codigo, turma })) }));
+        localStorage.setItem(chave, JSON.stringify({ concluidas: [...concluidas], horas: perfil.horas, horasAdicionais: Math.max(0, Number($('horas').value) || 0),
+          somenteHorarios: perfil.somenteHorarios, semestre: oferta.semestre, oferta: oferta.versao, bloqueios, grade: escolhidas.map(({ codigo, turma }) => ({ codigo, turma })) }));
       } catch { /* O planejamento também funciona sem armazenamento local. */ }
     }
-    $('resumo').textContent = escolhidas.length ? `${escolhidas.length} turma(s) na grade` : 'Adicione uma turma compatível para montar sua semana.';
-    const aulas = escolhidas.flatMap(t => t.encontros.map(e => ({ ...e, nome: `${t.codigo} · turma ${t.turma}` })));
+    const cargas = escolhidas.map(t => {
+      const disciplina = porCodigo.get(t.codigo);
+      return porCodigo.get(disciplina.referencia ?? disciplina.codigo)?.chs ?? disciplina.chs;
+    });
+    const horasGrade = cargas.reduce((total, carga) => total + (carga ?? 0), 0);
+    const cargasPendentes = cargas.filter(carga => carga == null).length;
+    $('resumo').textContent = escolhidas.length ? `${escolhidas.length} ${escolhidas.length === 1 ? 'disciplina' : 'disciplinas'} na grade` : 'Adicione uma disciplina compatível para montar sua grade.';
+    $('resumo').textContent += ' · ' + horasGrade + ' h na grade';
+    if (cargasPendentes) $('resumo').textContent += ' · Falta informar a carga horária de ' + cargasPendentes + (cargasPendentes === 1 ? ' disciplina' : ' disciplinas');
+    if (perfil.somenteHorarios || escolhidas.some(t => porCodigo.get(t.codigo).referencia)) $('resumo').textContent += ' · Simulação de horários';
+    const aulas = escolhidas.flatMap(t => t.encontros.map(e => ({ ...e, nome: `${t.codigo} · turma ${t.turma}${porCodigo.get(t.codigo).referencia ? ' · simulação' : ''}` })));
     const minuto = hora => Number(hora.slice(0,2))*60 + Number(hora.slice(3));
     const eventosSemana = [...aulas,...bloqueios];
+    $('baixarGrade').disabled = eventosSemana.length === 0;
     const primeiro = Math.min(8, ...eventosSemana.map(e=>Math.floor(minuto(e.inicio)/60)));
     const ultimo = Math.max(18, ...eventosSemana.map(e=>Math.ceil(minuto(e.fim)/60)));
     const alturas = ultimo-primeiro;
@@ -103,44 +208,87 @@ function iniciar({ curriculo, oferta, cenarios, historico }) {
         const bloco=criar('div','',e.nome?'aula':'ocupado');
         bloco.style.top=((minuto(e.inicio)/60-primeiro)*40)+'px';
         bloco.style.height=((minuto(e.fim)-minuto(e.inicio))*40/60)+'px';
-        bloco.title=(e.nome??'Estágio')+' · '+faixa(e);
-        bloco.append(criar('b',e.nome??'Estágio'),criar('small',e.inicio+'–'+e.fim));
+        bloco.title=(e.nome ?? e.compromisso ?? 'Estágio')+' · '+faixa(e);
+        bloco.append(criar('b',e.nome ?? e.compromisso ?? 'Estágio'),criar('small',e.inicio+'–'+e.fim));
         trilha.append(bloco);
       }
       coluna.append(trilha);
       return coluna;
     }));
-    $('bloqueios').replaceChildren(...bloqueios.map(b => botao('Remover ' + faixa(b), () => {
-      bloqueios = bloqueios.filter(item => item !== b);
-      atualizar();
-    })));
-    const normalizar = s => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+    for (const id of ['bloqueios', 'compromissos']) {
+      const itens = bloqueios.filter(b => Boolean(b.compromisso) === (id === 'compromissos'));
+      $(id).replaceChildren(...itens.map(b => botao(
+        'Remover ' + (b.compromisso ? b.compromisso + ' · ' : '') + faixa(b), () => {
+          bloqueios = bloqueios.filter(item => item !== b);
+          atualizar();
+        }
+      )));
+    }
     const busca = normalizar($('busca').value.trim());
     const filtro = $('filtro').value;
-    const visiveis = disciplinas.filter(d => turmasPorCodigo.get(d.codigo).length && !concluidas.has(d.codigo) && (!filtro || d.tipo === filtro) && normalizar(d.codigo + ' ' + d.nome).includes(busca));
+    const pendentes = disciplinas.filter(d => !concluidas.has(d.referencia ?? d.codigo));
+    const comTurmas = pendentes.filter(d => turmasPorCodigo.get(d.codigo).length);
+    const totalDisciplinas = new Set(comTurmas.map(d => d.referencia ?? d.codigo)).size;
+    $('cobertura').textContent = totalDisciplinas === 1
+      ? '1 disciplina ofertada ainda não concluída'
+      : totalDisciplinas + ' disciplinas ofertadas ainda não concluídas';
+    const visiveis = pendentes.filter(d => {
+      const codigoMatriz = d.referencia ?? d.codigo;
+      const exibir = busca || d.tipo === 'Obrigatória' || turmasPorCodigo.get(d.codigo).length;
+      return exibir && (!filtro || d.tipo === filtro) && normalizar(d.codigo + ' ' + codigoMatriz + ' ' + d.nome).includes(busca);
+    });
+    visiveis.sort((a, b) => Number(!turmasPorCodigo.get(a.codigo).length) - Number(!turmasPorCodigo.get(b.codigo).length));
     const linhas = visiveis.map(d => {
       const linha = criar('article', '', 'disc');
       linha.dataset.codigo = d.codigo;
-      linha.append(criar('h3', `${d.codigo} · ${d.nome}`), criar('small', d.periodo ? d.periodo + 'º período · ' + d.tipo : d.tipo));
+      linha.append(criar('h3', `${d.codigo} · ${d.nome}`), criar('small', d.comunicado ? (d.referencia ? 'Facultativa · equivalente a ' + d.referencia : 'Facultativa · disciplina nova') : d.referencia ? 'Oferta com outro código · equivalência com ' + d.referencia + ' a confirmar' : d.periodo ? d.periodo + 'º período · ' + d.tipo : d.tipo));
       const turmas = turmasPorCodigo.get(d.codigo);
+      if (d.comunicado) {
+        const orientacao = d.referencia
+          ? 'Solicite matrícula como facultativa. Depois, peça ao Colegiado o reconhecimento da equivalência com ' + d.referencia + '.'
+          : 'Solicite matrícula como facultativa. Após concluir, você pode pedir ao Colegiado a alteração para eletiva mediante requerimento.';
+        linha.append(criar('p', orientacao));
+      }
 
+      if (!turmas.length) {
+        const outros = disciplinas.filter(item => item.referencia === d.codigo).map(item => item.codigo);
+        linha.append(criar('p', outros.length
+          ? 'Sem turma pelo código ' + d.codigo + '. Oferta com o mesmo nome: ' + outros.join(', ') + '. Veja as orientações na ficha da turma.'
+          : 'Nenhuma turma deste código foi localizada na oferta consultada de ' + oferta.semestre + '.'));
+      }
       for (const t of turmas) {
         const card = criar('div', '', 'turma');
         card.dataset.turma = t.turma;
         const resultado = avaliar(d, t, perfil);
         card.dataset.status = resultado.status;
         card.append(criar('strong', 'Turma ' + t.turma));
+        const nomes = t.docentes?.nomes ?? (d.docente ? [d.docente] : []);
+        const docentes = criar('small', nomes.length
+          ? [...nomes, t.docentes?.local ?? d.local].filter(Boolean).join(' · ')
+          : t.docentes?.fonte ? 'Docente não informado no Zeppelin' : 'Docência não confirmada na fonte consultada');
+        if (t.docentes?.fonte) {
+          const fonteDocentes = criar('a', 'Fonte dos docentes');
+          fonteDocentes.href = t.docentes.fonte;
+          docentes.append(' · ', fonteDocentes);
+        }
+        card.append(docentes);
         if (t.encontros.length) card.append(criar('p', t.encontros.map(faixa).join(' · ')));
         for (const motivo of resultado.motivos) card.append(criar('p', motivo, 'motivo'));
-        const link = criar('a', t.situacao === 'confirmada_zeppelin' ? 'Fonte: Zeppelin' : 'Fonte do registro');
-        link.href = t.fonte;
-        card.append(link);
-        if (t.conferencia_decom?.situacao === 'divergencia_pendente_de_esclarecimento') card.append(criar('small', 'Divergência entre fontes pendente de esclarecimento. Horário exibido conforme o Zeppelin.'));
+        if (t.situacao === 'confirmada_comunicado') card.append(criar('small', 'Horário informado no comunicado do DECOM.'));
+        if (t.fonte) {
+          const link = criar('a', t.situacao === 'confirmada_zeppelin' ? 'Fonte: Zeppelin' : 'Fonte do registro');
+          link.href = t.fonte;
+          card.append(link);
+        }
         if (t.situacao === 'confirmada_decom_cruzamento_zeppelin_pendente') card.append(criar('small', 'Confirmada pelo DECOM · conferência no Zeppelin pendente'));
         if (resultado.status === 'compativel') {
           const selecionada = escolhidas.includes(t);
-          card.append(botao(selecionada ? 'Remover da grade' : 'Adicionar à grade', () => {
-            escolhidas = escolhidas.filter(item => item.codigo !== t.codigo);
+          card.append(botao(selecionada ? 'Remover da grade' : (perfil.somenteHorarios || d.referencia) ? 'Adicionar à simulação' : 'Adicionar à grade', () => {
+            const codigoCurricular = d.referencia ?? d.codigo;
+            escolhidas = escolhidas.filter(item => {
+              const outra = porCodigo.get(item.codigo);
+              return (outra.referencia ?? outra.codigo) !== codigoCurricular;
+            });
             if (!selecionada) escolhidas.push(t);
             atualizar();
           }));
@@ -157,7 +305,8 @@ function iniciar({ curriculo, oferta, cenarios, historico }) {
     concluidas.clear();
     (caso?.concluidas ?? []).forEach(c => concluidas.add(c));
     caixas.forEach((caixa, codigo) => { caixa.checked = concluidas.has(codigo); });
-    $('horas').value = caso?.horas_integralizadas ?? 0;
+    $('somenteHorarios').checked = false;
+    $('horas').value = Math.max(0, (caso?.horas_integralizadas ?? 0) - somarHoras(concluidas));
     $('filtro').value = caso?.caso === 'Eletiva' ? 'Eletiva' : '';
     $('busca').value = '';
     $('mensagem').textContent = '';
@@ -165,34 +314,48 @@ function iniciar({ curriculo, oferta, cenarios, historico }) {
     escolhidas = (caso?.grade ?? []).map(g => turmasPorCodigo.get(g.codigo)?.find(t => t.turma === g.turma)).filter(Boolean);
     atualizar();
   };
-  for (const id of ['horas','busca','filtro']) $(id).oninput = atualizar;
-  $('bloquear').onsubmit = evento => {
+  for (const id of ['horas','busca','filtro','somenteHorarios']) $(id).oninput = atualizar;
+  function registrarBloqueio(evento, diaId, inicioId, fimId, mensagemId, compromisso) {
     evento.preventDefault();
-    const inicio = $('inicio').value, fim = $('fim').value;
-    if (!inicio || !fim || inicio >= fim) {
-      $('mensagem').textContent = 'O fim precisa ser posterior ao início.';
+    const inicio = $(inicioId).value;
+    const fim = $(fimId).value;
+    if (compromisso === '') {
+      $(mensagemId).textContent = 'Informe o nome do compromisso.';
       return;
     }
-    const selecionado = $('dia').value;
-    for (const dia of selecionado === 'todos' ? diaUtil : [selecionado]) {
-      if (!bloqueios.some(b => b.dia === dia && b.inicio === inicio && b.fim === fim)) bloqueios.push({ dia, inicio, fim });
+    if (!inicio || !fim || inicio >= fim) {
+      $(mensagemId).textContent = 'O fim precisa ser posterior ao início.';
+      return;
     }
-    $('mensagem').textContent = 'Horário de estágio registrado.';
+    const selecionado = $(diaId).value;
+    for (const dia of selecionado === 'todos' ? diaUtil : [selecionado]) {
+      if (!bloqueios.some(b => b.dia === dia && b.inicio === inicio && b.fim === fim && b.compromisso === compromisso)) {
+        bloqueios.push({ dia, inicio, fim, compromisso });
+      }
+    }
+    $(mensagemId).textContent = compromisso ? 'Compromisso registrado.' : 'Horário de estágio registrado.';
     atualizar();
-  };
+  }
+
+  $('bloquear').onsubmit = evento => registrarBloqueio(evento, 'dia', 'inicio', 'fim', 'mensagem');
+  $('compromisso').onsubmit = evento => registrarBloqueio(
+    evento, 'diaCompromisso', 'inicioCompromisso', 'fimCompromisso', 'mensagemCompromisso',
+    $('nomeCompromisso').value.trim()
+  );
   if (!demonstracao) {
     try {
       const salvo = JSON.parse(localStorage.getItem(chave));
       if (salvo) {
-        for (const codigo of salvo.concluidas) {
+        for (const codigo of salvo.concluidas ?? []) {
           if (!caixas.has(codigo)) continue;
           concluidas.add(codigo);
           caixas.get(codigo).checked = true;
         }
-        $('horas').value = salvo.horas || 0;
-        if (salvo.oferta === oferta.versao) {
-          bloqueios = salvo.bloqueios;
-          escolhidas = salvo.grade.map(g => turmasPorCodigo.get(g.codigo)?.find(t => t.turma === g.turma)).filter(Boolean);
+        $('horas').value = salvo.horasAdicionais ?? Math.max(0, (salvo.horas || 0) - somarHoras(concluidas));
+        $('somenteHorarios').checked = salvo.somenteHorarios === true;
+        if (salvo.semestre === oferta.semestre || salvo.oferta === oferta.versao || (oferta.semestre === '2026/2' && salvo.oferta === '2026-2-2026-11-27-zeppelin')) {
+          bloqueios = salvo.bloqueios ?? [];
+          escolhidas = (salvo.grade ?? []).map(g => turmasPorCodigo.get(g.codigo)?.find(t => t.turma === g.turma)).filter(Boolean);
         }
       }
     } catch { /* Primeiro acesso ou histórico indisponível. */ }
@@ -200,8 +363,21 @@ function iniciar({ curriculo, oferta, cenarios, historico }) {
   atualizar();
 }
 
-carregarBase().then(iniciar).catch(erro => {
-  $('fonte').textContent = 'Oferta indisponível';
+carregarBase().then(base => {
+  const seletor = $('curriculo');
+  seletor.disabled = false;
+  seletor.value = '';
+  $('fonte').textContent = 'Período ' + base.oferta.semestre;
+  seletor.onchange = () => {
+    iniciar(prepararBase(base, seletor.value));
+    $('planejamento').hidden = false;
+  };
+  if (new URLSearchParams(location.search).get('modo') === 'demonstracao') {
+    seletor.value = '5';
+    seletor.onchange();
+  }
+}).catch(erro => {
+  $('fonte').textContent = 'Período indisponível';
   $('erro').hidden = false;
   $('erro').textContent = erro.message;
 });

@@ -17,24 +17,27 @@ function pendencias(regra, concluidas, horas) {
   return ['regra curricular pendente de conferência'];
 }
 
-export function avaliar(disciplina, turma, { concluidas, horas, bloqueios, escolhidas }) {
-  if (concluidas.has(disciplina.codigo)) return { status: 'concluida', motivos: ['Disciplina já concluída'] };
+export function avaliar(disciplina, turma, { concluidas, horas, bloqueios, escolhidas, porCodigo, somenteHorarios = false }) {
+  if (concluidas.has(disciplina.referencia ?? disciplina.codigo)) return { status: 'concluida', motivos: ['Disciplina já concluída'] };
   const faltantes = pendencias(disciplina.regra, concluidas, horas);
-  if (faltantes.length) return { status: 'prerequisito', motivos: faltantes.map(item => 'Pré-requisito pendente: ' + item) };
+  if (faltantes.length && !somenteHorarios) return { status: 'prerequisito', motivos: faltantes.map(item => 'Pré-requisito pendente: ' + item) };
   if (!turma || !turma.situacao.startsWith('confirmada_') || !turma.encontros.length) {
     return { status: 'pendente', motivos: ['Horário pendente de confirmação'] };
   }
   const motivos = [];
   for (const encontro of turma.encontros) {
     for (const bloqueio of bloqueios) {
-      if (cruza(encontro, bloqueio)) motivos.push(`Conflito com estágio: ${faixa(bloqueio)} (aula ${encontro.inicio}–${encontro.fim})`);
+      if (cruza(encontro, bloqueio)) motivos.push(`Conflito com ${bloqueio.compromisso ?? 'estágio'}: ${faixa(bloqueio)} (aula ${encontro.inicio}–${encontro.fim})`);
     }
     for (const outra of escolhidas) {
-      if (outra.codigo === turma.codigo) continue;
+      if ((porCodigo?.get(outra.codigo)?.referencia ?? outra.codigo) === (disciplina.referencia ?? turma.codigo)) continue;
       if (outra.encontros.some(e => cruza(encontro, e))) {
         motivos.push(`Conflito com ${outra.codigo}, turma ${outra.turma}: ${faixa(encontro)}`);
       }
     }
   }
-  return motivos.length ? { status: 'conflito', motivos } : { status: 'compativel', motivos: ['Cabe na grade'] };
+  if (motivos.length) return { status: 'conflito', motivos };
+  const avisos = faltantes.map(item => 'Simulação · Pré-requisito pendente: ' + item);
+  if (disciplina.referencia && !disciplina.comunicado) avisos.push('Simulação · aproveitamento como ' + disciplina.referencia + ' a confirmar');
+  return { status: 'compativel', motivos: avisos.length ? avisos : ['Disponível para a grade'] };
 }
