@@ -47,23 +47,42 @@ function codigosDaRegra(regra) {
   return (regra.todos ?? regra.qualquer ?? []).flatMap(codigosDaRegra);
 }
 
-export function estimarSemestres(obrigatorias, concluidas, horas, cargaTotal, ritmo) {
+export function saldoCurricular(curriculo, concluidas, registradas) {
+  const feitas = curriculo.disciplinas.filter(d => concluidas.has(d.codigo));
+  const somar = tipo => feitas.filter(d => d.tipo === tipo).reduce((soma, d) => soma + d.chs, 0);
+  const eletivas = somar('Eletiva');
+  const componentes = [
+    { nome: 'Obrigatórias', falta: curriculo.disciplinas.filter(d => d.tipo === 'Obrigatória' && !concluidas.has(d.codigo)).reduce((soma, d) => soma + d.chs, 0) },
+    { nome: 'Eletivas', falta: Math.max(0, 360 - eletivas) },
+    ...curriculo.atividades.map(({ id, nome, horas }) => ({ nome, falta: Math.max(0, horas - registradas[id]) }))
+  ];
+  const horasValidas = somar('Obrigatória') + Math.min(360, eletivas) +
+    curriculo.atividades.filter(d => d.id !== 'extensao').reduce((soma, d) => soma + Math.min(d.horas, registradas[d.id]), 0);
+  return { componentes, horasValidas };
+}
+
+export function estimarSemestres(obrigatorias, concluidas, horas, horasRestantes, ritmo, minimoComponentes = 0) {
   const restantes = obrigatorias.filter(d => !concluidas.has(d.codigo));
-  const peso = new Map(restantes.map(d => [d.codigo, 0]));
+  const dependentes = new Map(restantes.map(d => [d.codigo, new Set()]));
   for (const d of restantes) {
-    for (const codigo of new Set(codigosDaRegra(d.regra))) {
-      if (peso.has(codigo)) peso.set(codigo, peso.get(codigo) + 1);
-    }
+    for (const codigo of codigosDaRegra(d.regra)) dependentes.get(codigo)?.add(d.codigo);
   }
-  const comparar = (a, b) => peso.get(b.codigo) - peso.get(a.codigo) || a.periodo - b.periodo;
+  function profundidade(codigo, visitados = new Set()) {
+    if (visitados.has(codigo)) return 0;
+    const caminho = new Set([...visitados, codigo]);
+    return Math.max(0, ...[...dependentes.get(codigo)].map(filho => 1 + profundidade(filho, caminho)));
+  }
+  const profundidades = new Map(restantes.map(d => [d.codigo, profundidade(d.codigo)]));
+  const comparar = (a, b) => profundidades.get(b.codigo) - profundidades.get(a.codigo) ||
+    dependentes.get(b.codigo).size - dependentes.get(a.codigo).size || a.periodo - b.periodo;
   const prontas = (feitas, carga) => restantes.filter(d => !feitas.has(d.codigo) &&
     !pendencias(d.regra, feitas, carga).length).sort(comparar);
   const prioridade = prontas(concluidas, horas);
-  if (!Number.isFinite(ritmo) || ritmo <= 0) return { prioridade, semestres: null };
-  if (restantes.some(d => d.chs > ritmo)) return { prioridade, semestres: null, cargaInsuficiente: true };
+  const etapas = [];
+  if (!Number.isFinite(ritmo) || ritmo <= 0) return { prioridade, semestres: null, etapas };
+  if (restantes.some(d => d.chs > ritmo)) return { prioridade, semestres: null, cargaInsuficiente: true, etapas };
 
   const feitas = new Set(concluidas);
-  const etapas = [];
   let carga = horas;
   while (feitas.size < concluidas.size + restantes.length) {
     const etapa = [];
@@ -73,11 +92,16 @@ export function estimarSemestres(obrigatorias, concluidas, horas, cargaTotal, ri
       ocupado += d.chs;
       etapa.push(d);
     }
-    if (!etapa.length && carga >= cargaTotal) return { prioridade, semestres: null, etapas };
+    if (!etapa.length) {
+      const bloqueios = [...new Set(restantes.filter(d => !feitas.has(d.codigo))
+        .flatMap(d => pendencias(d.regra, feitas, carga)))];
+      return { prioridade, semestres: null, etapas, bloqueios };
+    }
     etapa.forEach(d => feitas.add(d.codigo));
     etapas.push(etapa);
-    carga = Math.max(carga + ocupado, Math.min(cargaTotal, carga + ritmo));
+    carga += ocupado;
   }
-  const pelaCarga = Math.ceil(Math.max(0, cargaTotal - horas) / ritmo);
-  return { prioridade, semestres: Math.max(pelaCarga, etapas.length), etapas };
+  return { prioridade, etapas, semestres: Math.max(
+    Math.ceil(Math.max(horasRestantes, minimoComponentes) / ritmo), etapas.length
+  ) };
 }

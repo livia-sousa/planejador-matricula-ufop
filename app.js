@@ -1,5 +1,5 @@
 import { carregarBase, prepararBase } from './base.mjs';
-import { avaliar, dias, faixa, estimarSemestres } from './regras.mjs';
+import { avaliar, dias, faixa, estimarSemestres, saldoCurricular } from './regras.mjs';
 
 const $ = id => document.getElementById(id);
 const criar = (tag, texto = '', classe = '') => {
@@ -168,6 +168,24 @@ function iniciar({ curriculo, oferta, cenarios }) {
     return [...codigos].reduce((total, codigo) => total + porCodigo.get(codigo).chs, 0);
   }
 
+  const requisitos = new Map();
+  $('requisitosFormatura').replaceChildren();
+  $('ajustesGrade').hidden = true;
+  for (const componente of curriculo.atividades) {
+    const linha = criar('label', componente.nome + ' · horas registradas');
+    const entrada = criar('input');
+    entrada.type = 'number';
+    entrada.min = '0';
+    entrada.value = '0';
+    entrada.oninput = atualizar;
+    const saldo = criar('small');
+    linha.append(entrada, saldo);
+    $('requisitosFormatura').append(linha);
+    requisitos.set(componente.id, { entrada, saldo });
+  }
+  const resumoComponentes = criar('p');
+  $('requisitosFormatura').prepend(resumoComponentes);
+
   function atualizar() {
     for (const { contador, codigos, alternar, titulo } of grupos.values()) {
       const feitas = codigos.filter(codigo => concluidas.has(codigo));
@@ -183,17 +201,31 @@ function iniciar({ curriculo, oferta, cenarios }) {
     }
     const horasDisciplinas = somarHoras(concluidas);
     const perfil = { concluidas, horas: horasDisciplinas + Math.max(0, Number($('horas').value) || 0), somenteHorarios: $('somenteHorarios').checked, bloqueios, escolhidas, porCodigo };
-    $('percentualCurso').textContent = porcentagem.format(perfil.horas / curriculo.cargaTotal);
+    const registradas = Object.fromEntries([...requisitos].map(([id, { entrada }]) =>
+      [id, Math.max(0, Number(entrada.value) || 0)]));
+    const { componentes, horasValidas } = saldoCurricular(curriculo, concluidas, registradas);
+    const horasOutras = Math.max(0, Number($('horas').value) || 0);
+    perfil.horas += curriculo.atividades.filter(d => d.id !== 'extensao').reduce((total, d) => total + Math.min(d.horas, registradas[d.id]), 0);
+    const horasProgresso = Math.min(curriculo.cargaTotal, horasValidas + horasOutras);
+    $('percentualCurso').textContent = porcentagem.format(horasProgresso / curriculo.cargaTotal);
     $('progressoCurso').max = curriculo.cargaTotal;
-    $('progressoCurso').value = Math.min(perfil.horas, curriculo.cargaTotal);
-    $('totalHoras').textContent = perfil.horas + ' de ' + curriculo.cargaTotal + ' h integralizadas';
+    $('progressoCurso').value = horasProgresso;
+    $('totalHoras').textContent = horasProgresso + ' de ' + curriculo.cargaTotal + ' h contabilizadas';
     const faltam = obrigatorias.filter(d => !concluidas.has(d.codigo));
     $('resumoPendencias').textContent = faltam.length === 1
       ? '1 obrigatória pendente' : faltam.length + ' obrigatórias pendentes';
-    const horasRestantes = Math.max(0, curriculo.cargaTotal - perfil.horas);
+    resumoComponentes.textContent = componentes.slice(0, 2).map(c => c.nome + ': ' + c.falta + ' h restantes').join(' · ');
+    curriculo.atividades.forEach(({id}, i) => {
+      requisitos.get(id).saldo.textContent = componentes[i + 2].falta + ' h restantes';
+    });
+    const horasRestantes = curriculo.cargaTotal - horasProgresso;
+    const minimoComponentes = Math.max(
+      componentes.filter(c => !c.nome.startsWith('Extensão total')).reduce((total, c) => total + c.falta, 0),
+      ...componentes.map(c => c.falta)
+    );
     const ritmo = $('horasSemestre').valueAsNumber;
-    const { prioridade, semestres, cargaInsuficiente } = estimarSemestres(
-      obrigatorias, concluidas, perfil.horas, curriculo.cargaTotal, ritmo
+    const { prioridade, semestres, cargaInsuficiente, etapas, bloqueios: bloqueiosProjecao } = estimarSemestres(
+      obrigatorias, concluidas, perfil.horas, horasRestantes, ritmo, minimoComponentes
     );
     const elegiveis = new Set(prioridade.map(d => d.codigo));
     const ordenadas = [...prioridade, ...faltam.filter(d => !elegiveis.has(d.codigo))];
@@ -204,19 +236,30 @@ function iniciar({ curriculo, oferta, cenarios }) {
     let textoEstimativa = 'Informe uma carga prevista maior que zero.';
     if (ritmo > 0) {
       if (cargaInsuficiente) textoEstimativa = 'A carga prevista é menor que a de uma obrigatória pendente.';
-      else if (semestres === null) textoEstimativa = 'Há pré-requisitos pendentes sem uma sequência calculável.';
-      else textoEstimativa = horasRestantes + ' h restantes · ' + semestres +
+      else if (semestres === null) textoEstimativa = 'A sequência depende de cumprir: ' + bloqueiosProjecao.join(', ') + '.';
+      else textoEstimativa = semestres +
         (semestres === 1 ? ' semestre estimado' : ' semestres estimados');
     }
     $('estimativa').textContent = textoEstimativa;
-    const mantidas = escolhidas.filter(t => avaliar(porCodigo.get(t.codigo), t, perfil).status === 'compativel');
-    if (mantidas.length < escolhidas.length) $('mensagem').textContent = 'A grade foi ajustada. Veja os motivos nas turmas removidas.';
-    escolhidas = mantidas;
+    $('etapasFormatura').replaceChildren(...etapas.map((etapa, i) => criar('li',
+      'Semestre ' + (i + 1) + ': ' + etapa.map(d => d.nome).join(', '))));
+    const removidas = [];
+    escolhidas = escolhidas.filter(t => {
+      const d = porCodigo.get(t.codigo);
+      const resultado = avaliar(d, t, perfil);
+      if (resultado.status === 'compativel') return true;
+      removidas.push(t.codigo + ' · ' + d.nome + ' (turma ' + t.turma + '): ' + resultado.motivos.join('; '));
+      return false;
+    });
+    if (removidas.length) {
+      $('ajustesGrade').hidden = false;
+      $('ajustesGrade').textContent = 'Removidas da grade: ' + removidas.join(' | ');
+    }
     perfil.escolhidas = escolhidas;
     if (!demonstracao) {
       try {
         localStorage.setItem(chave, JSON.stringify({ concluidas: [...concluidas], horas: perfil.horas, horasAdicionais: Math.max(0, Number($('horas').value) || 0),
-          somenteHorarios: perfil.somenteHorarios, semestre: oferta.semestre, oferta: oferta.versao, bloqueios, grade: escolhidas.map(({ codigo, turma }) => ({ codigo, turma })) }));
+          horasPorComponente: registradas, somenteHorarios: perfil.somenteHorarios, semestre: oferta.semestre, oferta: oferta.versao, bloqueios, grade: escolhidas.map(({ codigo, turma }) => ({ codigo, turma })) }));
       } catch { /* O planejamento também funciona sem armazenamento local. */ }
     }
     const cargas = escolhidas.map(t => {
@@ -394,6 +437,7 @@ function iniciar({ curriculo, oferta, cenarios }) {
           caixas.get(codigo).checked = true;
         }
         $('horas').value = salvo.horasAdicionais ?? Math.max(0, (salvo.horas || 0) - somarHoras(concluidas));
+        for (const [id, { entrada }] of requisitos) entrada.value = salvo.horasPorComponente?.[id] ?? 0;
         $('somenteHorarios').checked = salvo.somenteHorarios === true;
         if (salvo.semestre === oferta.semestre || salvo.oferta === oferta.versao || (oferta.semestre === '2026/2' && salvo.oferta === '2026-2-2026-11-27-zeppelin')) {
           bloqueios = salvo.bloqueios ?? [];
