@@ -51,13 +51,18 @@ export function saldoCurricular(curriculo, concluidas, registradas) {
   const feitas = curriculo.disciplinas.filter(d => concluidas.has(d.codigo));
   const somar = tipo => feitas.filter(d => d.tipo === tipo).reduce((soma, d) => soma + d.chs, 0);
   const eletivas = somar('Eletiva');
+  const totalAtv = curriculo.atividades.filter(d => d.id !== 'extensao').reduce((total, d) => total + d.horas, 0);
+  const atv = Math.min(totalAtv, registradas.atv);
+  const facultativas = Math.min(60, registradas.facultativas);
   const componentes = [
     { nome: 'Obrigatórias', falta: curriculo.disciplinas.filter(d => d.tipo === 'Obrigatória' && !concluidas.has(d.codigo)).reduce((soma, d) => soma + d.chs, 0) },
     { nome: 'Eletivas', falta: Math.max(0, 360 - eletivas) },
-    ...curriculo.atividades.map(({ id, nome, horas }) => ({ nome, falta: Math.max(0, horas - registradas[id]) }))
+    { nome: 'Atividades acadêmicas', falta: totalAtv - atv },
+    { nome: 'Facultativas', falta: 60 - facultativas },
+    ...curriculo.atividades.filter(d => d.id === 'extensao')
+      .map(d => ({ nome: d.nome, falta: Math.max(0, d.horas - registradas.extensao) }))
   ];
-  const horasValidas = somar('Obrigatória') + Math.min(360, eletivas) +
-    curriculo.atividades.filter(d => d.id !== 'extensao').reduce((soma, d) => soma + Math.min(d.horas, registradas[d.id]), 0);
+  const horasValidas = somar('Obrigatória') + Math.min(360, eletivas) + atv + facultativas;
   return { componentes, horasValidas };
 }
 

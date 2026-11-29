@@ -78,3 +78,7 @@ section{border-radius:14px;padding:1.15rem;box-shadow:0 3px 12px #431b2e08}
 .legenda-grade caption{text-align:left;font-weight:700;margin-bottom:.55rem}
 .legenda-grade th,.legenda-grade td{padding:.45rem;border-bottom:1px solid var(--linha)}
 .legenda-grade th{background:#f5edf1}
+
+#requisitosFormatura label{margin:.65rem 0}
+#requisitosFormatura input{display:block;width:100%;margin:.25rem 0}
+#requisitosFormatura small{display:block;color:#694f5c}

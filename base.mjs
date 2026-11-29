@@ -21,7 +21,7 @@ export function validarOferta(oferta, disciplinas) {
 }
 
 export async function lerJson(caminho) {
-  const resposta = await fetch(caminho + '?v=4', { cache: 'no-cache' });
+  const resposta = await fetch(caminho + '?v=6', { cache: 'no-cache' });
   if (!resposta.ok) throw new Error('Falha ao carregar ' + caminho);
   return resposta.json();
 }
