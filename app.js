@@ -1,5 +1,5 @@
-import { carregarBase, prepararBase } from './base.mjs?v=3';
-import { avaliar, dias, faixa, estimarSemestres, saldoCurricular } from './regras.mjs?v=3';
+import { carregarBase, prepararBase } from './base.mjs?v=4';
+import { avaliar, dias, faixa, estimarSemestres, saldoCurricular } from './regras.mjs?v=4';
 
 const $ = id => document.getElementById(id);
 const criar = (tag, texto = '', classe = '') => {
