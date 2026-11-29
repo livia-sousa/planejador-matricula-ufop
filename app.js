@@ -1,5 +1,5 @@
-import { carregarBase, prepararBase } from './base.mjs';
-import { avaliar, dias, faixa, estimarSemestres, saldoCurricular } from './regras.mjs';
+import { carregarBase, prepararBase } from './base.mjs?v=2';
+import { avaliar, dias, faixa, estimarSemestres, saldoCurricular } from './regras.mjs?v=2';
 
 const $ = id => document.getElementById(id);
 const criar = (tag, texto = '', classe = '') => {
@@ -455,8 +455,16 @@ carregarBase().then(base => {
   seletor.value = '';
   $('fonte').textContent = 'Período ' + base.oferta.semestre;
   seletor.onchange = () => {
-    iniciar(prepararBase(base, seletor.value));
-    $('planejamento').hidden = false;
+    $('erro').hidden = true;
+    $('planejamento').hidden = true;
+    try {
+      iniciar(prepararBase(base, seletor.value));
+      $('planejamento').hidden = false;
+    } catch (erro) {
+      $('erro').textContent = 'Não foi possível abrir este currículo. ' + erro.message;
+      $('erro').hidden = false;
+      console.error(erro);
+    }
   };
   if (new URLSearchParams(location.search).get('modo') === 'demonstracao') {
     seletor.value = '5';
