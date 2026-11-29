@@ -21,13 +21,26 @@ export function validarOferta(oferta, disciplinas) {
 }
 
 export async function lerJson(caminho) {
-  const resposta = await fetch(caminho + '?v=2', { cache: 'no-cache' });
+  const resposta = await fetch(caminho + '?v=3', { cache: 'no-cache' });
   if (!resposta.ok) throw new Error('Falha ao carregar ' + caminho);
   return resposta.json();
 }
 
 export function prepararBase({ curriculos, oferta, cenarios, facultativas }, numero) {
-  const curriculo = curriculos[numero];
+  const matriz = curriculos[numero];
+  // Matrizes publicadas antes do resumo de formatura não têm este campo.
+  const atividadesAnteriores = [
+    { id: 'atividades', nome: 'Atividades acadêmicas', horas: numero === '4' ? 360 : 120 }
+  ];
+  if (numero === '5') atividadesAnteriores.push(
+    { id: 'atividadesExt', nome: 'Atividades acadêmicas extensionistas', horas: 120 },
+    { id: 'extensao', nome: 'Extensão total (incluindo componentes reconhecidos)', horas: 330 }
+  );
+  const curriculo = {
+    ...matriz,
+    cargaTotal: matriz.cargaTotal ?? 3300,
+    atividades: Array.isArray(matriz.atividades) ? matriz.atividades : atividadesAnteriores
+  };
   const codigos = new Set(curriculo.disciplinas.map(d => d.codigo));
   const externas = numero === '5'
     ? (oferta.consulta_externa ?? []).filter(d => !codigos.has(d.codigo) && codigos.has(d.referencia))
