@@ -17,7 +17,7 @@ function botao(texto, acao) {
 
 const normalizar = texto => texto.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
 
-function baixarGrade(semestre, curriculo) {
+function baixarGrade(semestre, curriculo, escolhidas, porCodigo) {
   const documento = document.implementation.createHTMLDocument('Grade de horários · UFOP');
   documento.documentElement.lang = 'pt-BR';
   const estilo = documento.createElement('style');
@@ -34,6 +34,26 @@ function baixarGrade(semestre, curriculo) {
   const main = documento.createElement('main');
   main.append(criar('h1', 'Grade de horários'), criar('p', $('fonte').textContent),
     criar('p', $('resumo').textContent), $('semana').cloneNode(true));
+  if (escolhidas.length) {
+    const tabela = criar('table', '', 'legenda-grade');
+    tabela.createCaption().textContent = 'Disciplinas da grade';
+    const cabecalho = tabela.createTHead().insertRow();
+    for (const titulo of ['Código', 'Turma', 'Disciplina', 'Prédio']) {
+      const coluna = criar('th', titulo);
+      coluna.scope = 'col';
+      cabecalho.append(coluna);
+    }
+    const corpo = tabela.createTBody();
+    for (const turma of escolhidas) {
+      const disciplina = porCodigo.get(turma.codigo);
+      const linha = corpo.insertRow();
+      for (const valor of [turma.codigo, turma.turma, disciplina.nome,
+        turma.docentes?.local ?? disciplina.local ?? '—']) {
+        linha.insertCell().textContent = valor;
+      }
+    }
+    main.append(tabela);
+  }
   documento.body.append(main);
   const url = URL.createObjectURL(new Blob(['<!doctype html>', documento.documentElement.outerHTML],
     { type: 'text/html;charset=utf-8' }));
@@ -83,7 +103,7 @@ function iniciar({ curriculo, oferta, cenarios }) {
     $('dia').add(new Option(nome, id));
     $('diaCompromisso').add(new Option(nome, id));
   });
-  $('baixarGrade').onclick = () => baixarGrade(oferta.semestre, curriculo.curriculo);
+  $('baixarGrade').onclick = () => baixarGrade(oferta.semestre, curriculo.curriculo, escolhidas, porCodigo);
   cenarios.forEach((c, i) => $('cenario').add(new Option(c.caso, i)));
   for (const d of [...obrigatorias, ...eletivas]) {
     const titulo = d.periodo ? d.periodo + 'º período' : 'Eletivas';
@@ -167,6 +187,18 @@ function iniciar({ curriculo, oferta, cenarios }) {
     $('progressoCurso').max = curriculo.cargaTotal;
     $('progressoCurso').value = Math.min(perfil.horas, curriculo.cargaTotal);
     $('totalHoras').textContent = perfil.horas + ' de ' + curriculo.cargaTotal + ' h integralizadas';
+    const faltam = obrigatorias.filter(d => !concluidas.has(d.codigo));
+    $('resumoPendencias').textContent = faltam.length === 1
+      ? '1 obrigatória pendente' : faltam.length + ' obrigatórias pendentes';
+    $('listaPendencias').replaceChildren(...(faltam.length
+      ? faltam.map(d => criar('li', d.codigo + ' · ' + d.nome))
+      : [criar('li', 'Todas as obrigatórias foram marcadas como concluídas.')]));
+    const horasRestantes = Math.max(0, curriculo.cargaTotal - perfil.horas);
+    const ritmo = $('horasSemestre').valueAsNumber;
+    $('estimativa').textContent = ritmo > 0
+      ? horasRestantes + ' h restantes · ' + Math.ceil(horasRestantes / ritmo) +
+        (horasRestantes > 0 && horasRestantes <= ritmo ? ' semestre estimado pela carga' : ' semestres estimados pela carga')
+      : 'Informe uma carga prevista maior que zero.';
     const mantidas = escolhidas.filter(t => avaliar(porCodigo.get(t.codigo), t, perfil).status === 'compativel');
     if (mantidas.length < escolhidas.length) $('mensagem').textContent = 'A grade foi ajustada. Veja os motivos nas turmas removidas.';
     escolhidas = mantidas;
@@ -314,7 +346,7 @@ function iniciar({ curriculo, oferta, cenarios }) {
     escolhidas = (caso?.grade ?? []).map(g => turmasPorCodigo.get(g.codigo)?.find(t => t.turma === g.turma)).filter(Boolean);
     atualizar();
   };
-  for (const id of ['horas','busca','filtro','somenteHorarios']) $(id).oninput = atualizar;
+  for (const id of ['horas','horasSemestre','busca','filtro','somenteHorarios']) $(id).oninput = atualizar;
   function registrarBloqueio(evento, diaId, inicioId, fimId, mensagemId, compromisso) {
     evento.preventDefault();
     const inicio = $(inicioId).value;

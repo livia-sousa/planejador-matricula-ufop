@@ -22,6 +22,14 @@
         <div class="progresso-topo"><span>Progresso no curso</span><strong id="percentualCurso"></strong></div>
         <progress id="progressoCurso" aria-label="Carga horária integralizada"></progress>
         <small id="totalHoras" role="status"></small>
+      </div>
+      <div class="planejar-formatura">
+        <details><summary id="resumoPendencias">Obrigatórias pendentes</summary><ul id="listaPendencias"></ul></details>
+        <details><summary>Estimar semestres restantes</summary>
+          <label>Carga prevista por semestre (h) <input id="horasSemestre" type="number" min="1" step="1" value="360"></label>
+          <p id="estimativa" role="status"></p>
+          <small>Estimativa pela carga horária. A oferta, os pré-requisitos e outras exigências curriculares podem mudar o prazo.</small>
+        </details>
       </div><div id="concluidas"></div><label>Outras horas já integralizadas <input id="horas" type="number" min="0" value="0"></label>
       <small>Inclua somente horas reconhecidas no histórico que ainda não entraram na soma das disciplinas marcadas.</small></section>
       <section><h2>Horários de estágio</h2><form id="bloquear"><label>Dia <select id="dia"><option value="todos">Segunda a sexta</option></select></label><div class="intervalo"><label>De <input id="inicio" type="time" required value="13:00"></label><label>Até <input id="fim" type="time" required value="18:00"></label></div><button>Bloquear horário</button><p id="mensagem" role="status"></p></form><div id="bloqueios"></div></section>

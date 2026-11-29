@@ -68,3 +68,13 @@ section{border-radius:14px;padding:1.15rem;box-shadow:0 3px 12px #431b2e08}
 #nomeCompromisso,#concluidas input[type=search]{width:100%}
 #concluidas input[type=search]{margin-bottom:.5rem}
 #compromissos button{margin:.2rem 0}
+
+.planejar-formatura{margin-bottom:1rem}
+.planejar-formatura details{margin:.55rem 0;padding:.55rem;background:#f7edf1;border-radius:8px}
+.planejar-formatura summary{font-weight:650;color:var(--vinho)}
+#listaPendencias{max-height:13rem;overflow:auto;padding-left:1.2rem;font-size:.85rem}
+#horasSemestre{width:100%;margin:.3rem 0}
+.legenda-grade{width:100%;margin-top:1.5rem;border-collapse:collapse;text-align:left}
+.legenda-grade caption{text-align:left;font-weight:700;margin-bottom:.55rem}
+.legenda-grade th,.legenda-grade td{padding:.45rem;border-bottom:1px solid var(--linha)}
+.legenda-grade th{background:#f5edf1}
