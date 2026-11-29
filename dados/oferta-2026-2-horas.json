@@ -29,7 +29,8 @@
           "Ivair Ramos Silva"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC101",
@@ -58,7 +59,8 @@
           "Karla Alexsandra de Souza Joriatti"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC102",
@@ -87,7 +89,8 @@
           "Rafael Alves Bonfim de Queiroz"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Bloco de Salas de Aula"
     },
     {
       "codigo": "BCC105",
@@ -116,7 +119,8 @@
           "Andrea Gomes Campos"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Bloco de Salas de Aula"
     },
     {
       "codigo": "BCC105",
@@ -145,7 +149,8 @@
           "Karla Alexsandra de Souza Joriatti"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC105",
@@ -174,7 +179,8 @@
           "Luis Gustavo de Oliveira Miranda"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC109",
@@ -210,7 +216,8 @@
           "Racyus Delano Garcia Pacífico"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC109",
@@ -246,7 +253,8 @@
           "Racyus Delano Garcia Pacífico"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC111",
@@ -275,7 +283,8 @@
           "José Romildo Malaquias"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC111",
@@ -304,7 +313,8 @@
           "José Romildo Malaquias"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC113",
@@ -334,7 +344,8 @@
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
         "local": "ICEB"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC124",
@@ -364,7 +375,8 @@
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
         "local": "ICEB"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC128",
@@ -394,7 +406,8 @@
         ],
         "local": "ICEB",
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC132",
@@ -430,7 +443,8 @@
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/",
         "local": "ICEB"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC136",
@@ -459,7 +473,8 @@
           "Joubert de Castro Lima"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Bloco de Salas de Aula"
     },
     {
       "codigo": "BCC137",
@@ -515,7 +530,8 @@
           "Carlos Frederico Marcelo da Cunha Cavalcanti"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC137",
@@ -571,7 +587,8 @@
           "Carlos Frederico Marcelo da Cunha Cavalcanti"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC137",
@@ -629,7 +646,8 @@
           "Racyus Delano Garcia Pacífico"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC137",
@@ -687,7 +705,8 @@
           "Racyus Delano Garcia Pacífico"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC138",
@@ -733,7 +752,8 @@
         ],
         "local": "ICEB",
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC201",
@@ -769,7 +789,8 @@
           "Pablo Luiz Araújo Munhoz"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC201",
@@ -805,7 +826,8 @@
           "Luiz Carlos Bambirra Torres"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC201",
@@ -840,7 +862,8 @@
           "Pablo Luiz Araújo Munhoz"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC201",
@@ -876,7 +899,8 @@
           "Puca Huachi Vaz Penna"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC201",
@@ -911,7 +935,8 @@
           "José Romildo Malaquias"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC203",
@@ -956,7 +981,8 @@
           "Guilherme Tavares de Assis"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Bloco de Salas de Aula"
     },
     {
       "codigo": "BCC204",
@@ -985,7 +1011,8 @@
           "Marco Antonio Moreira de Carvalho"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Bloco de Salas de Aula"
     },
     {
       "codigo": "BCC241",
@@ -1014,7 +1041,8 @@
           "Anderson Almeida Ferreira"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Bloco de Salas de Aula"
     },
     {
       "codigo": "BCC244",
@@ -1043,7 +1071,8 @@
           "Rodrigo Geraldo Ribeiro"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC263",
@@ -1072,7 +1101,8 @@
           "Ricardo Augusto Rabelo Oliveira Morato"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Bloco de Salas de Aula"
     },
     {
       "codigo": "BCC264",
@@ -1101,7 +1131,8 @@
           "Carlos Frederico Marcelo da Cunha Cavalcanti"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Bloco de Salas de Aula"
     },
     {
       "codigo": "BCC321",
@@ -1130,7 +1161,8 @@
           "Guilherme Tavares de Assis"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Bloco de Salas de Aula"
     },
     {
       "codigo": "BCC322",
@@ -1159,7 +1191,8 @@
           "Tiago Garcia de Senna Carneiro"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Bloco de Salas de Aula"
     },
     {
       "codigo": "BCC323",
@@ -1188,7 +1221,8 @@
           "Aline Norberta de Brito"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC324",
@@ -1217,7 +1251,8 @@
           "Saul Emanuel Delabrida Silva"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC325",
@@ -1246,7 +1281,8 @@
           "Carlos Henrique Gomes Ferreira"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Bloco de Salas de Aula"
     },
     {
       "codigo": "BCC327",
@@ -1275,7 +1311,8 @@
           "Rafael Alves Bonfim de Queiroz"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC328",
@@ -1304,7 +1341,8 @@
           "Rodrigo Geraldo Ribeiro"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC342",
@@ -1333,7 +1371,8 @@
           "Gustavo Peixoto Silva"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Bloco de Salas de Aula"
     },
     {
       "codigo": "BCC342",
@@ -1362,7 +1401,8 @@
           "Gladston Juliano Prates Moreira"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC361",
@@ -1391,7 +1431,8 @@
           "Daniel Ludovico Guidoni"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Bloco de Salas de Aula"
     },
     {
       "codigo": "BCC362",
@@ -1420,7 +1461,8 @@
           "Joubert de Castro Lima"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC392",
@@ -1452,7 +1494,8 @@
           "Euler Horta Marinho"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC392",
@@ -1485,7 +1528,8 @@
           "Pablo Luiz Araújo Munhoz"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC392",
@@ -1519,7 +1563,8 @@
           "Rodrigo César Pedrosa Silva"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC392",
@@ -1552,7 +1597,8 @@
           "Vander Luis de Souza Freitas"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC392",
@@ -1579,7 +1625,8 @@
       "docentes": {
         "nomes": [],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC392",
@@ -1606,7 +1653,8 @@
       "docentes": {
         "nomes": [],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC393",
@@ -1631,7 +1679,8 @@
           "Valéria de Carvalho Santos"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC393",
@@ -1657,7 +1706,8 @@
           "Rodrigo Geraldo Ribeiro"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC393",
@@ -1683,7 +1733,8 @@
           "Vander Luis de Souza Freitas"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC393",
@@ -1709,7 +1760,8 @@
           "Reinaldo Silva Fortes"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC393",
@@ -1736,7 +1788,8 @@
           "Jadson Castro Gertrudes"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC406",
@@ -1765,7 +1818,8 @@
           "Eduardo José da Silva Luz"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC407",
@@ -1794,7 +1848,8 @@
           "Carlos Henrique Gomes Ferreira"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC425",
@@ -1823,7 +1878,8 @@
           "Eduardo José da Silva Luz"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC441",
@@ -1852,7 +1908,8 @@
           "Guilherme Tavares de Assis"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC445",
@@ -1881,7 +1938,8 @@
           "Tiago Garcia de Senna Carneiro"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC461",
@@ -1910,7 +1968,8 @@
           "Fernanda Sumika Hojo de Souza"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC463",
@@ -1955,7 +2014,8 @@
           "Marco Antonio Moreira de Carvalho"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC465",
@@ -1984,7 +2044,8 @@
           "Gladston Juliano Prates Moreira"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC466",
@@ -2030,7 +2091,8 @@
           "Puca Huachi Vaz Penna"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC481",
@@ -2059,7 +2121,8 @@
           "Aline Norberta de Brito"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC483",
@@ -2088,7 +2151,8 @@
           "Euler Horta Marinho"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC501",
@@ -2111,7 +2175,8 @@
           "Rodrigo César Pedrosa Silva"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "BCC502",
@@ -2134,7 +2199,8 @@
           "Rodrigo César Pedrosa Silva"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Bloco de Salas de Aula"
     },
     {
       "codigo": "BCC503",
@@ -2157,7 +2223,8 @@
           "Pablo Luiz Araújo Munhoz"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "CAT141",
@@ -2186,7 +2253,8 @@
           "Paulo Marcos de Barros Monteiro"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Escola de Minas"
     },
     {
       "codigo": "DIR260",
@@ -2209,7 +2277,8 @@
           "Kelly Christine Oliveira Mota de Andrade"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Direito e Turismo"
     },
     {
       "codigo": "EAD700",
@@ -2238,7 +2307,8 @@
           "Melliandro Mendes Galinari"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "CEAD"
     },
     {
       "codigo": "EAD700",
@@ -2267,7 +2337,8 @@
           "Melliandro Mendes Galinari"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "CEAD"
     },
     {
       "codigo": "EST202",
@@ -2296,7 +2367,8 @@
           "Sara Silverio"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "EST202",
@@ -2325,7 +2397,8 @@
           "Walmir dos Reis Miranda Filho"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "EST202",
@@ -2354,7 +2427,8 @@
           "Ricardo Tavares"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "EST202",
@@ -2383,7 +2457,8 @@
           "Marcelo Carlos Ribeiro"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "EST202",
@@ -2412,7 +2487,8 @@
           "Sara Silverio"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "EST202",
@@ -2441,7 +2517,8 @@
           "Marcelo Carlos Ribeiro"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "EST202",
@@ -2470,7 +2547,8 @@
           "Diana Campos de Oliveira"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "EST202",
@@ -2499,7 +2577,8 @@
           "Graziela Dutra Rocha Gouvea"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "LET966",
@@ -2528,7 +2607,8 @@
           "Gabriel Franca do Couto"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICHS"
     },
     {
       "codigo": "LET966",
@@ -2557,7 +2637,8 @@
           "Isis Tatiane Lima Alves"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Bloco de Salas de Aula"
     },
     {
       "codigo": "LET966",
@@ -2586,7 +2667,8 @@
           "Eli Ribeiro dos Santos"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "LET966",
@@ -2615,7 +2697,8 @@
           "Andreia Chagas Rocha Toffolo"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Artes Cênicas e Música"
     },
     {
       "codigo": "LET966",
@@ -2644,7 +2727,8 @@
           "Isis Tatiane Lima Alves"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Bloco de Salas de Aula"
     },
     {
       "codigo": "LET966",
@@ -2673,7 +2757,8 @@
           "Isis Tatiane Lima Alves"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Bloco de Salas de Aula"
     },
     {
       "codigo": "LET966",
@@ -2702,7 +2787,8 @@
           "Eli Ribeiro dos Santos"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "Bloco de Salas de Aula"
     },
     {
       "codigo": "MTM112",
@@ -2731,7 +2817,8 @@
           "Edney Augusto Jesus de Oliveira"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM112",
@@ -2760,7 +2847,8 @@
           "Vinicius Soares dos Reis"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM112",
@@ -2789,7 +2877,8 @@
           "Vinicius Vivaldino Pires de Almeida"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM112",
@@ -2818,7 +2907,8 @@
           "Jeferson Camilo Silva"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM122",
@@ -2853,7 +2943,8 @@
           "Leandro Correa Paes Leme"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM122",
@@ -2888,7 +2979,8 @@
           "Monique Rafaella Anunciacao de Oliveira"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM122",
@@ -2923,7 +3015,8 @@
           "Bruno Mendes Rodrigues"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM122",
@@ -2958,7 +3051,8 @@
           "Juliano Soares Dias"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM122",
@@ -2993,7 +3087,8 @@
           "Monique Rafaella Anunciacao de Oliveira"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM122",
@@ -3028,7 +3123,8 @@
           "Flavio Almeida Lemos"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM122",
@@ -3063,7 +3159,8 @@
           "Flavio Almeida Lemos"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM122",
@@ -3098,7 +3195,8 @@
           "Erica Resende Malaspina"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM122",
@@ -3133,7 +3231,8 @@
           "Dilhermando Ferreira Campos"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM123",
@@ -3162,7 +3261,8 @@
           "Rafael da Costa Pereira"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM123",
@@ -3191,7 +3291,8 @@
           "Jeferson Camilo Silva"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM123",
@@ -3220,7 +3321,8 @@
           "Wanderson Costa e Silva"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM123",
@@ -3249,7 +3351,8 @@
           "Antonio Marcos da Silva"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM123",
@@ -3278,7 +3381,8 @@
           "Thiago Fontes Santos"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM123",
@@ -3307,7 +3411,8 @@
           "Luiz Gustavo de Oliveira Carneiro"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM123",
@@ -3336,7 +3441,8 @@
           "Rogerio Gomes Alves"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM131",
@@ -3365,7 +3471,8 @@
           "Josue Geraldo Damasceno"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM131",
@@ -3394,7 +3501,8 @@
           "Vinicius Vivaldino Pires de Almeida"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     },
     {
       "codigo": "MTM131",
@@ -3423,7 +3531,8 @@
           "Rodrigo Geraldo do Couto"
         ],
         "fonte": "https://zeppelin10.ufop.br/HorarioAulas/"
-      }
+      },
+      "predio": "ICEB"
     }
   ],
   "versao": "2026-2-2026-11-28-horas",

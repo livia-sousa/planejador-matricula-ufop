@@ -1,5 +1,5 @@
 import { carregarBase, prepararBase } from './base.mjs';
-import { avaliar, dias, faixa } from './regras.mjs';
+import { avaliar, dias, faixa, estimarSemestres } from './regras.mjs';
 
 const $ = id => document.getElementById(id);
 const criar = (tag, texto = '', classe = '') => {
@@ -48,7 +48,7 @@ function baixarGrade(semestre, curriculo, escolhidas, porCodigo) {
       const disciplina = porCodigo.get(turma.codigo);
       const linha = corpo.insertRow();
       for (const valor of [turma.codigo, turma.turma, disciplina.nome,
-        turma.docentes?.local ?? disciplina.local ?? '—']) {
+        turma.predio ?? turma.docentes?.local ?? disciplina.local ?? '—']) {
         linha.insertCell().textContent = valor;
       }
     }
@@ -190,15 +190,25 @@ function iniciar({ curriculo, oferta, cenarios }) {
     const faltam = obrigatorias.filter(d => !concluidas.has(d.codigo));
     $('resumoPendencias').textContent = faltam.length === 1
       ? '1 obrigatória pendente' : faltam.length + ' obrigatórias pendentes';
-    $('listaPendencias').replaceChildren(...(faltam.length
-      ? faltam.map(d => criar('li', d.codigo + ' · ' + d.nome))
-      : [criar('li', 'Todas as obrigatórias foram marcadas como concluídas.')]));
     const horasRestantes = Math.max(0, curriculo.cargaTotal - perfil.horas);
     const ritmo = $('horasSemestre').valueAsNumber;
-    $('estimativa').textContent = ritmo > 0
-      ? horasRestantes + ' h restantes · ' + Math.ceil(horasRestantes / ritmo) +
-        (horasRestantes > 0 && horasRestantes <= ritmo ? ' semestre estimado pela carga' : ' semestres estimados pela carga')
-      : 'Informe uma carga prevista maior que zero.';
+    const { prioridade, semestres, cargaInsuficiente } = estimarSemestres(
+      obrigatorias, concluidas, perfil.horas, curriculo.cargaTotal, ritmo
+    );
+    const elegiveis = new Set(prioridade.map(d => d.codigo));
+    const ordenadas = [...prioridade, ...faltam.filter(d => !elegiveis.has(d.codigo))];
+    $('listaPendencias').replaceChildren(...(ordenadas.length
+      ? ordenadas.map(d => criar('li', d.codigo + ' · ' + d.nome +
+        (elegiveis.has(d.codigo) ? '' : ' · aguarda pré-requisito')))
+      : [criar('li', 'Todas as obrigatórias foram marcadas como concluídas.')]));
+    let textoEstimativa = 'Informe uma carga prevista maior que zero.';
+    if (ritmo > 0) {
+      if (cargaInsuficiente) textoEstimativa = 'A carga prevista é menor que a de uma obrigatória pendente.';
+      else if (semestres === null) textoEstimativa = 'Há pré-requisitos pendentes sem uma sequência calculável.';
+      else textoEstimativa = horasRestantes + ' h restantes · ' + semestres +
+        (semestres === 1 ? ' semestre estimado' : ' semestres estimados');
+    }
+    $('estimativa').textContent = textoEstimativa;
     const mantidas = escolhidas.filter(t => avaliar(porCodigo.get(t.codigo), t, perfil).status === 'compativel');
     if (mantidas.length < escolhidas.length) $('mensagem').textContent = 'A grade foi ajustada. Veja os motivos nas turmas removidas.';
     escolhidas = mantidas;
@@ -296,7 +306,7 @@ function iniciar({ curriculo, oferta, cenarios }) {
         card.append(criar('strong', 'Turma ' + t.turma));
         const nomes = t.docentes?.nomes ?? (d.docente ? [d.docente] : []);
         const docentes = criar('small', nomes.length
-          ? [...nomes, t.docentes?.local ?? d.local].filter(Boolean).join(' · ')
+          ? [...nomes, t.predio ?? t.docentes?.local ?? d.local].filter(Boolean).join(' · ')
           : t.docentes?.fonte ? 'Docente não informado no Zeppelin' : 'Docência não confirmada na fonte consultada');
         if (t.docentes?.fonte) {
           const fonteDocentes = criar('a', 'Fonte dos docentes');

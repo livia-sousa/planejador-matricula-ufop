@@ -41,3 +41,43 @@ export function avaliar(disciplina, turma, { concluidas, horas, bloqueios, escol
   if (disciplina.referencia && !disciplina.comunicado) avisos.push('Simulação · aproveitamento como ' + disciplina.referencia + ' a confirmar');
   return { status: 'compativel', motivos: avisos.length ? avisos : ['Disponível para a grade'] };
 }
+
+function codigosDaRegra(regra) {
+  if (regra.tipo === 'disciplina_concluida') return [regra.codigo];
+  return (regra.todos ?? regra.qualquer ?? []).flatMap(codigosDaRegra);
+}
+
+export function estimarSemestres(obrigatorias, concluidas, horas, cargaTotal, ritmo) {
+  const restantes = obrigatorias.filter(d => !concluidas.has(d.codigo));
+  const peso = new Map(restantes.map(d => [d.codigo, 0]));
+  for (const d of restantes) {
+    for (const codigo of new Set(codigosDaRegra(d.regra))) {
+      if (peso.has(codigo)) peso.set(codigo, peso.get(codigo) + 1);
+    }
+  }
+  const comparar = (a, b) => peso.get(b.codigo) - peso.get(a.codigo) || a.periodo - b.periodo;
+  const prontas = (feitas, carga) => restantes.filter(d => !feitas.has(d.codigo) &&
+    !pendencias(d.regra, feitas, carga).length).sort(comparar);
+  const prioridade = prontas(concluidas, horas);
+  if (!Number.isFinite(ritmo) || ritmo <= 0) return { prioridade, semestres: null };
+  if (restantes.some(d => d.chs > ritmo)) return { prioridade, semestres: null, cargaInsuficiente: true };
+
+  const feitas = new Set(concluidas);
+  const etapas = [];
+  let carga = horas;
+  while (feitas.size < concluidas.size + restantes.length) {
+    const etapa = [];
+    let ocupado = 0;
+    for (const d of prontas(feitas, carga)) {
+      if (ocupado + d.chs > ritmo) continue;
+      ocupado += d.chs;
+      etapa.push(d);
+    }
+    if (!etapa.length && carga >= cargaTotal) return { prioridade, semestres: null, etapas };
+    etapa.forEach(d => feitas.add(d.codigo));
+    etapas.push(etapa);
+    carga = Math.max(carga + ocupado, Math.min(cargaTotal, carga + ritmo));
+  }
+  const pelaCarga = Math.ceil(Math.max(0, cargaTotal - horas) / ritmo);
+  return { prioridade, semestres: Math.max(pelaCarga, etapas.length), etapas };
+}
